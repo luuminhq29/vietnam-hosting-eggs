@@ -1,0 +1,57 @@
+{
+  "checked_on": "2026-11-30",
+  "dry_run": true,
+  "tracked_runtimes": 31,
+  "tracked_docker_images": 90,
+  "lifecycle_alerts": [
+    {
+      "runtime": "Python",
+      "version": "3.10",
+      "eol_date": "2026-10-31",
+      "status": "EOL_REACHED",
+      "recommendation": "Python 3.13 / 3.14"
+    },
+    {
+      "runtime": "Node.js",
+      "version": "20",
+      "eol_date": "2026-04-30",
+      "status": "EOL_REACHED",
+      "recommendation": "Node.js 24 / 26 LTS"
+    },
+    {
+      "runtime": ".NET",
+      "version": "8.0",
+      "eol_date": "2026-11-10",
+      "status": "EOL_REACHED",
+      "recommendation": ".NET 10.0 LTS"
+    },
+    {
+      "runtime": ".NET",
+      "version": "9.0",
+      "eol_date": "2026-11-10",
+      "status": "EOL_REACHED",
+      "recommendation": ".NET 10.0 LTS / 11.0 STS"
+    },
+    {
+      "runtime": "PHP",
+      "version": "8.2",
+      "eol_date": "2026-12-31",
+      "status": "APPROACHING_EOL",
+      "recommendation": "PHP 8.4 / 8.5"
+    },
+    {
+      "runtime": "Ubuntu",
+      "version": "20.04",
+      "eol_date": "2025-05-31",
+      "status": "EOL_REACHED",
+      "recommendation": "Ubuntu 24.04 / 26.04 LTS"
+    },
+    {
+      "runtime": "Fedora",
+      "version": "43",
+      "eol_date": "2026-12-02",
+      "status": "APPROACHING_EOL",
+      "recommendation": "Fedora 44"
+    }
+  ]
+}
