@@ -1,11 +1,13 @@
 # Vietnam Hosting Universal Docker Image — Arch Linux (AMD64 NAT Container)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM archlinux:base-20261101.0.273800
+FROM archlinux:base-20261129.0.632636
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Arch Linux (AMD64 NAT Container)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN pacman -Syu --noconfirm \
     && pacman -S --noconfirm --needed bash ca-certificates curl wget git procps-ng iproute2 bind unzip zip tar nano vim shadow dropbear jq openssh openssl rsync tmux \

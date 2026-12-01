@@ -4,13 +4,13 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Nginx Web Server",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Customizable rootless Nginx 1.28 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.",
+  "description": "Customizable rootless Nginx 1.30 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "ghcr.io/luuminhq29/yolks:nginx_1.30"
   ],
   "startup": "mkdir -p /home/container/tmp /home/container/logs; sed \"s|__PORT__|{{SERVER_PORT}}|g; s|__DOCROOT__|/home/container/${WEBROOT}|g; s|__FALLBACK__|=404|g\" /home/container/nginx/nginx.conf.tpl > /home/container/tmp/nginx.conf; nginx -t -c /home/container/tmp/nginx.conf; echo \"VIETNAM HOSTING Nginx Ready on 0.0.0.0:{{SERVER_PORT}}\"; exec nginx -c /home/container/tmp/nginx.conf -g \"daemon off;\"",
   "config": {

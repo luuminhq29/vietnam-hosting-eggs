@@ -1,12 +1,12 @@
 {
   "id": "qdrant",
   "name": "Vietnam Hosting — Qdrant Vector Database",
-  "description": "High-performance Qdrant 1.13 vector similarity search engine with API key authentication and snapshot storage.",
+  "description": "High-performance Qdrant 1.20 vector similarity search engine with API key authentication and snapshot storage.",
   "category": "databases",
   "icon": "qdrant",
   "version": "1.0.0",
   "supported_versions": [
-    "1.13"
+    "1.20"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Qdrant 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+    "Qdrant 1.20 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.20"
   },
   "custom_docker_images": {
-    "Qdrant 1.13": "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+    "Qdrant 1.20": "ghcr.io/luuminhq29/yolks:qdrant_1.20"
   },
   "dockerfile_path": "docker/services/qdrant/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "Apache-2.0",
   "upstream_url": "https://qdrant.tech",
   "eula_required": false,

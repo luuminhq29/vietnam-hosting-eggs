@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Ollama CPU Runtime 0.6
+# Vietnam Hosting Universal Docker Image — Ollama CPU Runtime 0.40
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM ollama/ollama:0.6.2
+FROM ollama/ollama:0.40.19
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Ollama CPU Runtime 0.6" \
+      org.opencontainers.image.title="Vietnam Hosting — Ollama CPU Runtime 0.40" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

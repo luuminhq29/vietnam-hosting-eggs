@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — Kali Linux Minimal (NAT Container)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM kalilinux/kali-rolling:2026.3
+FROM kalilinux/kali-rolling@sha256:84f3e2652478d27ec240743a5935be6948c409e099207f407517f7891ab56321
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Kali Linux Minimal (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

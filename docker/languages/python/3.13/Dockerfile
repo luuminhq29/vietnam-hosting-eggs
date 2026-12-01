@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — Python 3.13
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM python:3.13-slim-bookworm
+FROM python:3.13-slim-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Python 3.13" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

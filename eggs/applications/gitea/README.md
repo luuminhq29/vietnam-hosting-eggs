@@ -9,7 +9,7 @@
 
 Lightweight Go-based Gitea self-hosted Git service downloaded directly from official dl.gitea.com (AMD64 & ARM64).
 
-- **Phiên bản hỗ trợ:** 1.23.x
+- **Phiên bản hỗ trợ:** 28.4.x
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Official Pterodactyl/Community Yolks (đã xác minh nguồn công khai)
@@ -38,7 +38,7 @@ Lightweight Go-based Gitea self-hosted Git service downloaded directly from offi
 
 | Biến (`env_variable`) | Tên hiển thị | Mặc định | Chỉnh sửa | Quy tắc (`rules`) | Mô tả |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| `GITEA_VERSION` | Gitea Version | `1.23.4` | Có | `required|string|max:32` | Official Gitea release version. |
+| `GITEA_VERSION` | Gitea Version | `28.4.0` | Có | `required|string|max:32` | Official Gitea release version. |
 
 ## 5. Lệnh khởi động & Dừng an toàn
 

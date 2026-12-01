@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Code Server (VS Code Web)",
   "author": "eggs@vietnam-hosting.net",
   "description": "Browser-based VS Code (code-server) workspace running unprivileged in /home/container/workspace with mandatory password auth (no Docker Socket).",

@@ -1,4 +1,4 @@
-# Vietnam Hosting — Valkey 8.1 (BSD Open-Source)
+# Vietnam Hosting — Valkey 9.2 (BSD Open-Source)
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `valkey` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Linux Foundation Valkey 8.1 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.
+Linux Foundation Valkey 9.2 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.
 
-- **Phiên bản hỗ trợ:** 8.1
+- **Phiên bản hỗ trợ:** 9.2
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Linux Foundation Valkey 8.1 Redis-compatible BSD-3-Clause in-memory store with s
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Valkey 8.1 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:valkey_8.1` |
+| Valkey 9.2 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:valkey_9.2` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/valkey/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

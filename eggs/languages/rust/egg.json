@@ -4,13 +4,14 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Rust Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Rust Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.",
+  "description": "Rust 1.99 Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.",
   "features": null,
   "docker_images": {
-    "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
+    "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+    "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
     "Rust Nightly (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_nightly"
   },
   "file_denylist": [],

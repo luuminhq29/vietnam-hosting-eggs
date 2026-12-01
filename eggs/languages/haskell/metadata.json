@@ -1,12 +1,12 @@
 {
   "id": "haskell",
   "name": "Vietnam Hosting — Haskell Hosting",
-  "description": "Haskell GHC 9.10 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
+  "description": "Haskell GHC 9.14 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
   "category": "languages",
   "icon": "haskell",
   "version": "1.0.0",
   "supported_versions": [
-    "GHC 9.10"
+    "GHC 9.14"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Haskell GHC 9.10 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.10"
+    "Haskell GHC 9.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.14"
   },
   "custom_docker_images": {
-    "Haskell GHC 9.10": "ghcr.io/luuminhq29/yolks:haskell_9.10"
+    "Haskell GHC 9.14": "ghcr.io/luuminhq29/yolks:haskell_9.14"
   },
   "dockerfile_path": "docker/languages/haskell/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "BSD-3-Clause",
   "upstream_url": "https://www.haskell.org",
   "eula_required": false,

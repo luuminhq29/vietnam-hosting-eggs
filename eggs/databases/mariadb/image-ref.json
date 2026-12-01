@@ -4,16 +4,18 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/services/mariadb/Dockerfile",
   "docker_images": {
-    "MariaDB 11.4 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+    "MariaDB 11.8 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.8",
+    "MariaDB 11.8 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:mariadb_11.8"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+    "ghcr.io/luuminhq29/yolks:mariadb_11.8",
+    "ghcr.io/pterodactyl/yolks:mariadb_11.8"
   ],
   "custom_ghcr_targets": {
-    "MariaDB 11.4 LTS": "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+    "MariaDB 11.8 LTS": "ghcr.io/luuminhq29/yolks:mariadb_11.8"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

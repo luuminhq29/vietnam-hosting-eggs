@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Zig 0.14 systems programming runtime with `zig build` ReleaseSafe support.
+Zig 0.17 systems programming runtime with `zig build` ReleaseSafe support.
 
-- **Phiên bản hỗ trợ:** 0.14.0
+- **Phiên bản hỗ trợ:** 0.17.1
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Zig 0.14 systems programming runtime with `zig build` ReleaseSafe support.
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Zig 0.14 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:zig_0.14` |
+| Zig 0.17 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:zig_0.17` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/zig/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

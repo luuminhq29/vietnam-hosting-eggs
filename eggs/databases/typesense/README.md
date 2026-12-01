@@ -1,4 +1,4 @@
-# Vietnam Hosting — Typesense 28.0
+# Vietnam Hosting — Typesense 30.2
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `typesense` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Open-source in-memory search engine Typesense 28.0 with mandatory API key and persistent data directory.
+Open-source in-memory search engine Typesense 30.2 with mandatory API key and persistent data directory.
 
-- **Phiên bản hỗ trợ:** 28.0
+- **Phiên bản hỗ trợ:** 30.2
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Open-source in-memory search engine Typesense 28.0 with mandatory API key and pe
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Typesense 28.0 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:typesense_28` |
+| Typesense 30.2 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:typesense_30` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/typesense/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

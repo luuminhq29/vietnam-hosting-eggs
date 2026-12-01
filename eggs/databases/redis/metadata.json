@@ -1,12 +1,13 @@
 {
   "id": "redis",
-  "name": "Vietnam Hosting — Redis 7.4",
-  "description": "Unprivileged Redis 7.4 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
+  "name": "Vietnam Hosting — Redis 8.6",
+  "description": "Unprivileged Redis 8.6 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
   "category": "databases",
   "icon": "redis",
   "version": "1.0.0",
   "supported_versions": [
-    "7.4"
+    "8.6",
+    "7.x"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,13 +18,14 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Redis 7.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_7.4"
+    "Redis 8.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_8.6",
+    "Redis 7 (Official Yolk)": "ghcr.io/pterodactyl/yolks:redis_7"
   },
   "custom_docker_images": {
-    "Redis 7.4": "ghcr.io/luuminhq29/yolks:redis_7.4"
+    "Redis 8.6": "ghcr.io/luuminhq29/yolks:redis_8.6"
   },
   "dockerfile_path": "docker/services/redis/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": true,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -46,7 +48,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "RSALv2 / SSPLv1",
   "upstream_url": "https://redis.io",
   "eula_required": false,

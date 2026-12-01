@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Minecraft Bedrock Dedicated Server",
   "author": "eggs@vietnam-hosting.net",
   "description": "Official Mojang Minecraft Bedrock Dedicated Server for Linux x86_64 (AMD64 only — Mojang does not ship native ARM64 Linux binaries).",

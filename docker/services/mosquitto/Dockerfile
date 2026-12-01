@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — Eclipse Mosquitto MQTT 2.0
+# Vietnam Hosting Universal Docker Image — Eclipse Mosquitto MQTT 2.0.23
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM eclipse-mosquitto:2.0.21
+FROM eclipse-mosquitto:2.0.23
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Eclipse Mosquitto MQTT 2.0" \
+      org.opencontainers.image.title="Vietnam Hosting — Eclipse Mosquitto MQTT 2.0.23" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata 

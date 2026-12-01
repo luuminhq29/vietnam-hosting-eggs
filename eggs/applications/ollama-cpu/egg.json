@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Ollama CPU Inference Server",
   "author": "eggs@vietnam-hosting.net",
-  "description": "CPU-only Ollama 0.6 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).",
+  "description": "CPU-only Ollama 0.40 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).",
   "features": null,
   "docker_images": {
-    "Ollama CPU 0.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.6"
+    "Ollama CPU 0.40 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.40"
   },
   "file_denylist": [],
   "startup": "export OLLAMA_HOST=\"${BIND_ADDRESS}:{{SERVER_PORT}}\" OLLAMA_MODELS=/home/container/.ollama/models OLLAMA_NUM_PARALLEL=1; exec ollama serve",

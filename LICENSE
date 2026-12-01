@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
---------------------------------------------------------------------------------
-UPSTREAM THIRD-PARTY SOFTWARE LICENSES NOTICE:
-Individual game servers, language runtimes, databases, Linux distributions, and
-applications referenced or downloaded by these Pterodactyl Eggs remain subject
-to their respective upstream licenses and EULAs (e.g., Mojang Minecraft EULA,
-Valve Steam Subscriber Agreement, GPL, Apache-2.0, BSD, SSPL, MIT).
-Vietnam Hosting does not redistribute proprietary game binaries.

@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — MariaDB 11.4 LTS
+# Vietnam Hosting Universal Docker Image — MariaDB 11.8 LTS
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM mariadb:11.4-noble
+FROM mariadb:11.8-noble
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — MariaDB 11.4 LTS" \
+      org.opencontainers.image.title="Vietnam Hosting — MariaDB 11.8 LTS" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

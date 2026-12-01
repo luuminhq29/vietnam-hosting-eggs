@@ -4,18 +4,20 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/languages/rust/stable/Dockerfile",
   "docker_images": {
-    "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
+    "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+    "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
     "Rust Nightly (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_nightly"
   },
   "ptdl_v1_images": [
+    "ghcr.io/pterodactyl/yolks:rust_latest",
     "ghcr.io/luuminhq29/yolks:rust_stable",
     "ghcr.io/luuminhq29/yolks:rust_nightly"
   ],
   "custom_ghcr_targets": {
-    "Rust Stable 1.86": "ghcr.io/luuminhq29/yolks:rust_stable",
+    "Rust Stable 1.99": "ghcr.io/luuminhq29/yolks:rust_stable",
     "Rust Nightly": "ghcr.io/luuminhq29/yolks:rust_nightly"
   },
   "ghcr_published": false,

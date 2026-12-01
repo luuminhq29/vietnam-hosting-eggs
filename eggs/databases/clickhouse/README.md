@@ -1,4 +1,4 @@
-# Vietnam Hosting — ClickHouse 25 LTS
+# Vietnam Hosting — ClickHouse 26 LTS
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `clickhouse` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Columnar OLAP ClickHouse 25 LTS analytics server with container-scoped data directory and memory limits.
+Columnar OLAP ClickHouse 26.3 LTS analytics server with container-scoped data directory and memory limits.
 
-- **Phiên bản hỗ trợ:** 25.3 LTS
+- **Phiên bản hỗ trợ:** 26.3 LTS
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Columnar OLAP ClickHouse 25 LTS analytics server with container-scoped data dire
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| ClickHouse 25.3 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:clickhouse_25` |
+| ClickHouse 26.3 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:clickhouse_26` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/clickhouse/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

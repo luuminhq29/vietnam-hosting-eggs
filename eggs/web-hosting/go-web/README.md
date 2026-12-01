@@ -9,7 +9,7 @@
 
 High-concurrency Go HTTP/Gin/Fiber/Echo web server compiled cleanly and bound to 0.0.0.0:{{SERVER_PORT}}.
 
-- **Phiên bản hỗ trợ:** Go 1.23, Go 1.25
+- **Phiên bản hỗ trợ:** Go 1.25, Go 1.26
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
@@ -29,11 +29,12 @@ High-concurrency Go HTTP/Gin/Fiber/Echo web server compiled cleanly and bound to
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Go 1.23 (Official Yolk) | `ghcr.io/pterodactyl/yolks:go_1.23` |
-| Go 1.25 (Vietnam Hosting GHCR - Build Required) | `ghcr.io/luuminhq29/yolks:go_1.25` |
+| Go 1.26 (Official Yolk) | `ghcr.io/pterodactyl/yolks:go_1.26` |
+| Go 1.25 (Official Yolk) | `ghcr.io/pterodactyl/yolks:go_1.25` |
+| Go 1.26 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:go_1.26` |
 
 > [!IMPORTANT]
-> Dockerfile nguồn được cung cấp tại `docker/languages/go/1.25/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).
+> Dockerfile nguồn được cung cấp tại `docker/languages/go/1.26/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).
 
 ## 4. Biến môi trường (Egg Variables)
 

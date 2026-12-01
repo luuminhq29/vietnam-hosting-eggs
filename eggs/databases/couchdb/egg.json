@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
-  "name": "Vietnam Hosting — Apache CouchDB 3.4",
+  "exported_at": "2026-12-01T00:00:00+00:00",
+  "name": "Vietnam Hosting — Apache CouchDB 3.5",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
+  "description": "Apache CouchDB 3.5 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
   "features": null,
   "docker_images": {
-    "CouchDB 3.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.4"
+    "CouchDB 3.5 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.5"
   },
   "file_denylist": [],
   "startup": "mkdir -p /home/container/data /home/container/etc; if [[ ! -f /home/container/etc/local.ini ]]; then   PW=\"${COUCHDB_PASSWORD:-$(openssl rand -base64 24 | tr -dc A-Za-z0-9 | head -c 24)}\";   printf \"[chttpd]\\nport = {{SERVER_PORT}}\\nbind_address = %s\\n[couchdb]\\ndatabase_dir = /home/container/data\\nview_index_dir = /home/container/data\\n[admins]\\n%s = %s\\n\"     \"${BIND_ADDRESS}\" \"${COUCHDB_USER}\" \"${PW}\" > /home/container/etc/local.ini; chmod 600 /home/container/etc/local.ini; fi; export ERL_FLAGS=\"-couch_ini /opt/couchdb/etc/default.ini /home/container/etc/local.ini\"; exec /opt/couchdb/bin/couchdb",
@@ -22,7 +22,7 @@
   },
   "scripts": {
     "installation": {
-      "script": "#!/usr/bin/env bash\n# ==============================================================================\n# Vietnam Hosting — Egg Installation Script Template\n# Egg: Vietnam Hosting — Apache CouchDB 3.4 (couchdb)\n# Website: https://vietnam-hosting.net\n# ==============================================================================\nset -euo pipefail\n\nSERVER_DIR=\"/mnt/server\"\nINSTALL_MARKER=\"${SERVER_DIR}/.vnh_installed\"\nmkdir -p \"${SERVER_DIR}\"\ncd \"${SERVER_DIR}\"\n\nif [[ -f \"${INSTALL_MARKER}\" ]]; then\n    echo \"[VNH][INSTALL] Reinstall detected for Vietnam Hosting — Apache CouchDB 3.4. Preserving user data.\"\n    VNH_REINSTALL=1\nelse\n    echo \"[VNH][INSTALL] First-time installation for Vietnam Hosting — Apache CouchDB 3.4.\"\n    VNH_REINSTALL=0\nfi\n\nmkdir -p /mnt/server/data /mnt/server/etc /mnt/server/backups\n\n{\n    printf 'egg_id=%s\\n' \"couchdb\"\n    printf 'version=%s\\n' \"1.0.0\"\n    printf 'installed_at=%s\\n' \"$(date -u +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || printf 'unknown')\"\n} > \"${INSTALL_MARKER}\"\n\necho \"[VNH][INSTALL] Completed installation for Vietnam Hosting — Apache CouchDB 3.4.\"\n",
+      "script": "#!/usr/bin/env bash\n# ==============================================================================\n# Vietnam Hosting — Egg Installation Script Template\n# Egg: Vietnam Hosting — Apache CouchDB 3.5 (couchdb)\n# Website: https://vietnam-hosting.net\n# ==============================================================================\nset -euo pipefail\n\nSERVER_DIR=\"/mnt/server\"\nINSTALL_MARKER=\"${SERVER_DIR}/.vnh_installed\"\nmkdir -p \"${SERVER_DIR}\"\ncd \"${SERVER_DIR}\"\n\nif [[ -f \"${INSTALL_MARKER}\" ]]; then\n    echo \"[VNH][INSTALL] Reinstall detected for Vietnam Hosting — Apache CouchDB 3.5. Preserving user data.\"\n    VNH_REINSTALL=1\nelse\n    echo \"[VNH][INSTALL] First-time installation for Vietnam Hosting — Apache CouchDB 3.5.\"\n    VNH_REINSTALL=0\nfi\n\nmkdir -p /mnt/server/data /mnt/server/etc /mnt/server/backups\n\n{\n    printf 'egg_id=%s\\n' \"couchdb\"\n    printf 'version=%s\\n' \"1.0.0\"\n    printf 'installed_at=%s\\n' \"$(date -u +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || printf 'unknown')\"\n} > \"${INSTALL_MARKER}\"\n\necho \"[VNH][INSTALL] Completed installation for Vietnam Hosting — Apache CouchDB 3.5.\"\n",
       "container": "ghcr.io/parkervcp/installers:debian",
       "entrypoint": "bash"
     }

@@ -7,6 +7,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — Fedora 44 (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 RUN dnf install -y --setopt=install_weak_deps=False --allowerasing \
         bash ca-certificates curl wget git procps-ng iproute bind-utils unzip zip tar nano vim shadow-utils dropbear jq nss_wrapper openssh-clients openssl proot rsync tmux \
     && dnf clean all

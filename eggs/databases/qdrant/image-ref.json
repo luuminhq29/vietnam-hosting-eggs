@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/services/qdrant/Dockerfile",
   "docker_images": {
-    "Qdrant 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+    "Qdrant 1.20 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.20"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+    "ghcr.io/luuminhq29/yolks:qdrant_1.20"
   ],
   "custom_ghcr_targets": {
-    "Qdrant 1.13": "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+    "Qdrant 1.20": "ghcr.io/luuminhq29/yolks:qdrant_1.20"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

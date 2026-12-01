@@ -4,7 +4,7 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — PHP Hosting (Nginx + PHP-FPM)",
   "author": "eggs@vietnam-hosting.net",
   "description": "Production PHP 8.2–8.5 hosting with Composer, rootless Nginx + PHP-FPM, common extensions, Laravel, Symfony, and WordPress readiness.",

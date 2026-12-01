@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-R 4.4 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.
+R 4.6 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.
 
-- **Phiên bản hỗ trợ:** 4.4
+- **Phiên bản hỗ trợ:** 4.6
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ R 4.4 statistical computing and Shiny/Plumber API runtime with user-space packag
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| R 4.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:r_4.4` |
+| R 4.6 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:r_4.6` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/r-lang/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

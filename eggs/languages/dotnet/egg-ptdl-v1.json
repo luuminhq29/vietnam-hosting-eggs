@@ -4,16 +4,17 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — C#/.NET Hosting",
   "author": "eggs@vietnam-hosting.net",
   "description": ".NET 8/9/10 LTS/11 STS runtime with ASP.NET Core, .NET Console, NuGet restore, and Release publish.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:dotnet_10",
+    "ghcr.io/pterodactyl/yolks:dotnet_10",
     "ghcr.io/luuminhq29/yolks:dotnet_11",
-    "ghcr.io/luuminhq29/yolks:dotnet_9",
-    "ghcr.io/luuminhq29/yolks:dotnet_8"
+    "ghcr.io/luuminhq29/yolks:dotnet_10",
+    "ghcr.io/pterodactyl/yolks:dotnet_9",
+    "ghcr.io/pterodactyl/yolks:dotnet_8"
   ],
   "startup": "export ASPNETCORE_URLS=\"http://0.0.0.0:{{SERVER_PORT}}\"; if [[ \"${AUTO_PUBLISH}\" == \"1\" ]] && [[ -n \"${PROJECT_FILE}\" ]] && [[ -f \"${PROJECT_FILE}\" ]]; then   dotnet publish \"${PROJECT_FILE}\" -c Release -o ./out --nologo; fi; if [[ -f \"./out/${APP_DLL}\" ]]; then exec dotnet \"./out/${APP_DLL}\"; else exec dotnet \"./${APP_DLL}\"; fi",
   "config": {

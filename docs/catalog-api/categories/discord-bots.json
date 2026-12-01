@@ -43,7 +43,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "background-worker",
@@ -86,7 +86,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "discord-js",
@@ -131,7 +131,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "discord-net",
@@ -154,10 +154,12 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
+        ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
         ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
-        ".NET 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_8"
+        ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11",
+        ".NET 8.0 (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_8"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -175,7 +177,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "discord-py",
@@ -221,7 +223,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "discordgo",
@@ -231,8 +233,8 @@
       "icon": "go",
       "version": "1.0.0",
       "supported_versions": [
-        "Go 1.23",
-        "Go 1.25"
+        "Go 1.25",
+        "Go 1.26"
       ],
       "supported_architectures": [
         "amd64",
@@ -243,8 +245,9 @@
       "minimum_disk_mb": 512,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-        "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25"
+        "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+        "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+        "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26"
       },
       "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
@@ -264,7 +267,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "dsharpplus",
@@ -287,9 +290,11 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10"
+        ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
+        ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
+        ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -307,7 +312,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "eris",
@@ -352,7 +357,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "generic-bot",
@@ -395,7 +400,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "jda",
@@ -440,7 +445,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "nextcord",
@@ -486,7 +491,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "pycord",
@@ -532,7 +537,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "scheduled-script",
@@ -575,7 +580,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "serenity-rust",
@@ -585,7 +590,7 @@
       "icon": "rust",
       "version": "1.0.0",
       "supported_versions": [
-        "Rust Stable 1.86"
+        "Rust Stable 1.99"
       ],
       "supported_architectures": [
         "amd64",
@@ -596,9 +601,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+        "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+        "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -616,7 +622,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "telegram-bot-nodejs",
@@ -661,7 +667,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "telegram-bot-python",
@@ -707,7 +713,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "twilight-rust",
@@ -717,7 +723,7 @@
       "icon": "rust",
       "version": "1.0.0",
       "supported_versions": [
-        "Rust Stable 1.86"
+        "Rust Stable 1.99"
       ],
       "supported_architectures": [
         "amd64",
@@ -728,9 +734,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+        "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+        "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -748,7 +755,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

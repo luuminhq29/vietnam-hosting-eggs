@@ -7,9 +7,11 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — MySQL 8.4 LTS" \
       org.opencontainers.image.licenses="MIT"
 
-RUN dnf install -y --setopt=install_weak_deps=False --allowerasing \
-        bash ca-certificates curl wget git procps-ng iproute bind-utils unzip zip tar nano vim shadow-utils  \
-    && dnf clean all
+USER root
+
+RUN microdnf install -y --setopt=install_weak_deps=0 \
+        bash ca-certificates git procps-ng iproute unzip zip tar shadow-utils  \
+    && microdnf clean all
 
 RUN (id -u container >/dev/null 2>&1 || useradd -m -d /home/container -s /bin/bash container) \
     && mkdir -p /opt/vnh /home/container \

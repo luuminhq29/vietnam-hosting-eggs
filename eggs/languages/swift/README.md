@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Server-side Swift 6.1 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.
+Server-side Swift 6.4 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.
 
-- **Phiên bản hỗ trợ:** 6.1
+- **Phiên bản hỗ trợ:** 6.4
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Server-side Swift 6.1 hosting (Vapor/Hummingbird ready) with Swift Package Manag
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Swift 6.1 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:swift_6.1` |
+| Swift 6.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:swift_6.4` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/swift/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

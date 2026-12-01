@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Modern Caddy 2.9 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.
+Modern Caddy 2.11 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.
 
-- **Phiên bản hỗ trợ:** 2.9
+- **Phiên bản hỗ trợ:** 2.11
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Modern Caddy 2.9 rootless web server & reverse proxy configured via Caddyfile bo
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Caddy 2.9 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:caddy_2.9` |
+| Caddy 2.11 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:caddy_2.11` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/caddy/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Julia 1.11 scientific computing and web/API runtime with Project.toml environment isolation.
+Julia 1.12 scientific computing and web/API runtime with Project.toml environment isolation.
 
-- **Phiên bản hỗ trợ:** 1.11
+- **Phiên bản hỗ trợ:** 1.12
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Julia 1.11 scientific computing and web/API runtime with Project.toml environmen
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Julia 1.11 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:julia_1.11` |
+| Julia 1.12 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:julia_1.12` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/julia/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

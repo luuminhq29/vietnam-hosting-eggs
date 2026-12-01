@@ -1,4 +1,4 @@
-# Vietnam Hosting — TimescaleDB (PostgreSQL 17)
+# Vietnam Hosting — TimescaleDB (PostgreSQL 18)
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `timescaledb` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-PostgreSQL 17 with TimescaleDB hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.
+PostgreSQL 18 with TimescaleDB 2.31 hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.
 
-- **Phiên bản hỗ trợ:** 2.18 (PostgreSQL 17)
+- **Phiên bản hỗ trợ:** 2.31 (PostgreSQL 18)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ PostgreSQL 17 with TimescaleDB hypertable extension preloaded, SCRAM-SHA-256 aut
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| TimescaleDB PG17 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:timescaledb_pg17` |
+| TimescaleDB PG18 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:timescaledb_pg18` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/timescaledb/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

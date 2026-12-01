@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Gitea Git Server",
   "author": "eggs@vietnam-hosting.net",
   "description": "Lightweight Go-based Gitea self-hosted Git service downloaded directly from official dl.gitea.com (AMD64 & ARM64).",
@@ -31,7 +31,7 @@
       "name": "Gitea Version",
       "description": "Official Gitea release version.",
       "env_variable": "GITEA_VERSION",
-      "default_value": "1.23.4",
+      "default_value": "28.4.0",
       "user_viewable": true,
       "user_editable": true,
       "rules": "required|string|max:32"

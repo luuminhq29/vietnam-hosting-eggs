@@ -1,4 +1,4 @@
-# Vietnam Hosting — Redis 7.4
+# Vietnam Hosting — Redis 8.6
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `redis` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Unprivileged Redis 7.4 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.
+Unprivileged Redis 8.6 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.
 
-- **Phiên bản hỗ trợ:** 7.4
+- **Phiên bản hỗ trợ:** 8.6, 7.x
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://redis.io (Giấy phép: `RSALv2 / SSPLv1`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Unprivileged Redis 7.4 in-memory store with mandatory strong authentication, RDB
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Redis 7.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:redis_7.4` |
+| Redis 8.6 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:redis_8.6` |
+| Redis 7 (Official Yolk) | `ghcr.io/pterodactyl/yolks:redis_7` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/redis/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

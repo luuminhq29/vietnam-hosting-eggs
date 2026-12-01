@@ -4,7 +4,7 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Bash Shell Hosting",
   "author": "eggs@vietnam-hosting.net",
   "description": "Unprivileged GNU Bash automation and scripting runtime on Debian 13 with curl, jq, rsync, and OpenSSL.",

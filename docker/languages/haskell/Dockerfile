@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Haskell GHC 9.10 + Cabal
+# Vietnam Hosting Universal Docker Image — Haskell GHC 9.14 + Cabal
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM haskell:9.10-slim
+FROM haskell:9.14
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Haskell GHC 9.10 + Cabal" \
+      org.opencontainers.image.title="Vietnam Hosting — Haskell GHC 9.14 + Cabal" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Elixir 1.18 (Erlang/OTP 27) runtime with Mix, Hex, and Phoenix web/bot application support.
+Elixir 1.19 (Erlang/OTP 28) runtime with Mix, Hex, and Phoenix web/bot application support.
 
-- **Phiên bản hỗ trợ:** 1.18 (OTP 27)
+- **Phiên bản hỗ trợ:** 1.19 (OTP 28)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://elixir-lang.org (Giấy phép: `Apache-2.0`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Elixir 1.18 (Erlang/OTP 27) runtime with Mix, Hex, and Phoenix web/bot applicati
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Elixir 1.18 OTP 27 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:elixir_1.18` |
+| Elixir Stable (Official Yolk) | `ghcr.io/pterodactyl/yolks:elixir_latest` |
+| Elixir 1.19 OTP 28 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:elixir_1.19` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/elixir/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

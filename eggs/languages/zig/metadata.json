@@ -1,12 +1,12 @@
 {
   "id": "zig",
   "name": "Vietnam Hosting — Zig Hosting",
-  "description": "Zig 0.14 systems programming runtime with `zig build` ReleaseSafe support.",
+  "description": "Zig 0.17 systems programming runtime with `zig build` ReleaseSafe support.",
   "category": "languages",
   "icon": "zig",
   "version": "1.0.0",
   "supported_versions": [
-    "0.14.0"
+    "0.17.1"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Zig 0.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:zig_0.14"
+    "Zig 0.17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:zig_0.17"
   },
   "custom_docker_images": {
-    "Zig 0.14": "ghcr.io/luuminhq29/yolks:zig_0.14"
+    "Zig 0.17": "ghcr.io/luuminhq29/yolks:zig_0.17"
   },
   "dockerfile_path": "docker/languages/zig/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://ziglang.org",
   "eula_required": false,

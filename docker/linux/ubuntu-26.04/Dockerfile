@@ -8,6 +8,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — Ubuntu 26.04 LTS (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
     LC_ALL=C.UTF-8

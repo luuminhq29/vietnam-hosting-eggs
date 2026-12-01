@@ -1,12 +1,12 @@
 {
   "id": "kotlin",
   "name": "Vietnam Hosting — Kotlin Hosting",
-  "description": "Kotlin 2.1 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
+  "description": "Kotlin 2.4 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
   "category": "languages",
   "icon": "kotlin",
   "version": "1.0.0",
   "supported_versions": [
-    "2.1 (JDK 21)"
+    "2.4 (JDK 21)"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Kotlin 2.1 + JDK 21 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:kotlin_2.1"
+    "Kotlin 2.4 + JDK 21 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:kotlin_2.4"
   },
   "custom_docker_images": {
-    "Kotlin 2.1 + JDK 21": "ghcr.io/luuminhq29/yolks:kotlin_2.1"
+    "Kotlin 2.4 + JDK 21": "ghcr.io/luuminhq29/yolks:kotlin_2.4"
   },
   "dockerfile_path": "docker/languages/kotlin/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "Apache-2.0",
   "upstream_url": "https://kotlinlang.org",
   "eula_required": false,

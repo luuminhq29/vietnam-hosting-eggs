@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — Caddy 2.9 Rootless Web Server
+# Vietnam Hosting Universal Docker Image — Caddy 2.11 Rootless Web Server
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM caddy:2.9-alpine
+FROM caddy:2.11-alpine
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Caddy 2.9 Rootless Web Server" \
+      org.opencontainers.image.title="Vietnam Hosting — Caddy 2.11 Rootless Web Server" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata openssl

@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — Meilisearch 1.13
+# Vietnam Hosting Universal Docker Image — Meilisearch 1.59
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM getmeili/meilisearch:v1.13.3
+FROM getmeili/meilisearch:v1.59.0
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Meilisearch 1.13" \
+      org.opencontainers.image.title="Vietnam Hosting — Meilisearch 1.59" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata 

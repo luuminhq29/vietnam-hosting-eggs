@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Open WebUI chat interface connecting to Ollama CPU or OpenAI-compatible APIs (CPU-only by default; GPU requires admin Node setup).
+Open WebUI 0.13 chat interface connecting to Ollama CPU or OpenAI-compatible APIs (CPU-only by default; GPU requires admin Node setup).
 
-- **Phiên bản hỗ trợ:** 0.5.x
+- **Phiên bản hỗ trợ:** 0.13.x
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Open WebUI chat interface connecting to Ollama CPU or OpenAI-compatible APIs (CP
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Open WebUI 0.5 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:open_webui_0.5` |
+| Open WebUI 0.13 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:open_webui_0.13` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/open-webui/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/services/nginx/Dockerfile",
   "docker_images": {
-    "Nginx 1.28 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "Nginx 1.30 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.30"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "ghcr.io/luuminhq29/yolks:nginx_1.30"
   ],
   "custom_ghcr_targets": {
-    "Nginx 1.28": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "Nginx 1.30": "ghcr.io/luuminhq29/yolks:nginx_1.30"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

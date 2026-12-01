@@ -1,12 +1,12 @@
 {
   "id": "julia",
   "name": "Vietnam Hosting — Julia Hosting",
-  "description": "Julia 1.11 scientific computing and web/API runtime with Project.toml environment isolation.",
+  "description": "Julia 1.12 scientific computing and web/API runtime with Project.toml environment isolation.",
   "category": "languages",
   "icon": "julia",
   "version": "1.0.0",
   "supported_versions": [
-    "1.11"
+    "1.12"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Julia 1.11 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:julia_1.11"
+    "Julia 1.12 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:julia_1.12"
   },
   "custom_docker_images": {
-    "Julia 1.11": "ghcr.io/luuminhq29/yolks:julia_1.11"
+    "Julia 1.12": "ghcr.io/luuminhq29/yolks:julia_1.12"
   },
   "dockerfile_path": "docker/languages/julia/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://julialang.org",
   "eula_required": false,

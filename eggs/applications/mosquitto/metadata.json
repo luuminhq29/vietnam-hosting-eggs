@@ -6,7 +6,7 @@
   "icon": "mosquitto",
   "version": "1.0.0",
   "supported_versions": [
-    "2.0.21"
+    "2.0.23"
   ],
   "supported_architectures": [
     "amd64",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "EPL-2.0 / EDL-1.0",
   "upstream_url": "https://mosquitto.org",
   "eula_required": false,

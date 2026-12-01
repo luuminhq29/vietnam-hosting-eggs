@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-High-performance Bun JavaScript & TypeScript runtime with built-in Bun package manager.
+High-performance Bun 1.4 JavaScript & TypeScript runtime with built-in Bun package manager.
 
-- **Phiên bản hỗ trợ:** 1.2
+- **Phiên bản hỗ trợ:** 1.4
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://bun.sh (Giấy phép: `MIT`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,10 +29,11 @@ High-performance Bun JavaScript & TypeScript runtime with built-in Bun package m
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Bun 1.2 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:bun_1.2` |
+| Bun Stable (Official Yolk) | `ghcr.io/pterodactyl/yolks:bun_latest` |
+| Bun 1.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:bun_1.4` |
 
 > [!IMPORTANT]
-> Dockerfile nguồn được cung cấp tại `docker/languages/bun/1.2/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).
+> Dockerfile nguồn được cung cấp tại `docker/languages/bun/1.4/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).
 
 ## 4. Biến môi trường (Egg Variables)
 

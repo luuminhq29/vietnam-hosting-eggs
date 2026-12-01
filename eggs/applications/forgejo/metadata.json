@@ -6,7 +6,7 @@
   "icon": "forgejo",
   "version": "1.0.0",
   "supported_versions": [
-    "10.0 LTS"
+    "15.0 LTS / 17.x"
   ],
   "supported_architectures": [
     "amd64",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "GPL-3.0-or-later",
   "upstream_url": "https://forgejo.org",
   "eula_required": false,

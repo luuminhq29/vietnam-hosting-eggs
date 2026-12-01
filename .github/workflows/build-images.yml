@@ -3,8 +3,19 @@ name: Build & Publish Multi-Arch Docker Images (GHCR)
 on:
   workflow_dispatch:
     inputs:
+      image_group:
+        description: "Optional batch group to build (empty = all 90 images)"
+        type: choice
+        required: false
+        default: ""
+        options:
+          - ""
+          - "base"
+          - "languages"
+          - "linux"
+          - "services"
       image_filter:
-        description: "Filter by exact tag/id or prefix (e.g. ubuntu_24.04, linux-, base-, empty=all)"
+        description: "Filter by exact tag/id or prefix (comma-separated, e.g. ubuntu_24.04,linux-,base-; empty=all)"
         required: false
         default: ""
       platforms_override:
@@ -45,9 +56,19 @@ jobs:
           python3 - <<'PY'
           import json, os
           data = json.load(open("versions.json", encoding="utf-8"))
+          grp = os.environ.get("IMAGE_GROUP", "").strip()
           flt = os.environ.get("IMAGE_FILTER", "").strip()
           plat_ov = os.environ.get("PLATFORMS_OVERRIDE", "").strip()
           items = data["docker_images"]
+          if grp:
+              if grp == "base":
+                  items = [i for i in items if i["dockerfile"].startswith(("docker/base/", "docker/installers/"))]
+              elif grp == "languages":
+                  items = [i for i in items if i["dockerfile"].startswith("docker/languages/")]
+              elif grp == "linux":
+                  items = [i for i in items if i["dockerfile"].startswith("docker/linux/")]
+              elif grp == "services":
+                  items = [i for i in items if i["dockerfile"].startswith("docker/services/")]
           if flt:
               tokens = [t.strip() for t in flt.split(",") if t.strip()]
               items = [
@@ -63,10 +84,12 @@ jobs:
               }
               for i in items
           ]
+          print(f"Planned {len(matrix)} image build(s): {[m['tag'] for m in matrix]}")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
               fh.write(f"matrix={json.dumps({'include': matrix})}\n")
           PY
         env:
+          IMAGE_GROUP: ${{ inputs.image_group }}
           IMAGE_FILTER: ${{ inputs.image_filter }}
           PLATFORMS_OVERRIDE: ${{ inputs.platforms_override }}
 
@@ -75,9 +98,10 @@ jobs:
     needs: plan-matrix
     if: ${{ inputs.rollback_tag == '' }}
     runs-on: ubuntu-24.04
+    timeout-minutes: 45
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 10
       matrix: ${{ fromJson(needs.plan-matrix.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
@@ -103,8 +127,8 @@ jobs:
           labels: |
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
             org.opencontainers.image.description=Vietnam Hosting Universal Pterodactyl Docker Image (${{ matrix.tag }})
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
+          cache-from: type=gha,scope=${{ matrix.tag }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.tag }}
           sbom: true
           provenance: true
 

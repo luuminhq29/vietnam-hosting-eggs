@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Scala 3 & sbt runtime on Eclipse Temurin JDK 21 with memory-capped JVM execution.
+Scala 3.10 & sbt runtime on Eclipse Temurin JDK 21 with memory-capped JVM execution.
 
-- **Phiên bản hỗ trợ:** 3.6 (JDK 21)
+- **Phiên bản hỗ trợ:** 3.10 (JDK 21)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)

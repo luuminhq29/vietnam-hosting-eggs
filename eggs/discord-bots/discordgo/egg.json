@@ -4,14 +4,15 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — DiscordGo Bot",
   "author": "eggs@vietnam-hosting.net",
   "description": "Lightweight Go Discord bot hosting using DiscordGo with go.mod builds and minimal RAM footprint.",
   "features": null,
   "docker_images": {
-    "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-    "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25"
+    "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+    "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+    "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26"
   },
   "file_denylist": [],
   "startup": "if [[ -f go.mod ]] && [[ \"${AUTO_BUILD}\" == \"1\" ]]; then go build -trimpath -ldflags=\"-s -w\" -o \"./${BIN_NAME}\" .; fi; exec \"./${BIN_NAME}\"",

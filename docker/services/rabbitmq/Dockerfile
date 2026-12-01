@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — RabbitMQ 4.0
+# Vietnam Hosting Universal Docker Image — RabbitMQ 4.3
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM rabbitmq:4.0-management
+FROM rabbitmq:4.3-management
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — RabbitMQ 4.0" \
+      org.opencontainers.image.title="Vietnam Hosting — RabbitMQ 4.3" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

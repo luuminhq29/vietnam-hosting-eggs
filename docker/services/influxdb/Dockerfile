@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — InfluxDB 2.7
+# Vietnam Hosting Universal Docker Image — InfluxDB 2.10
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM influxdb:2.7-alpine
+FROM influxdb:2.10-alpine
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — InfluxDB 2.7" \
+      org.opencontainers.image.title="Vietnam Hosting — InfluxDB 2.10" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata 

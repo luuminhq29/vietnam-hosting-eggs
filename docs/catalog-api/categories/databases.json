@@ -4,13 +4,13 @@
   "eggs": [
     {
       "id": "clickhouse",
-      "name": "Vietnam Hosting — ClickHouse 25 LTS",
-      "description": "Columnar OLAP ClickHouse 25 LTS analytics server with container-scoped data directory and memory limits.",
+      "name": "Vietnam Hosting — ClickHouse 26 LTS",
+      "description": "Columnar OLAP ClickHouse 26.3 LTS analytics server with container-scoped data directory and memory limits.",
       "category": "databases",
       "icon": "clickhouse",
       "version": "1.0.0",
       "supported_versions": [
-        "25.3 LTS"
+        "26.3 LTS"
       ],
       "supported_architectures": [
         "amd64",
@@ -21,7 +21,7 @@
       "minimum_disk_mb": 4096,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "ClickHouse 25.3 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:clickhouse_25"
+        "ClickHouse 26.3 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:clickhouse_26"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -41,17 +41,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "couchdb",
-      "name": "Vietnam Hosting — Apache CouchDB 3.4",
-      "description": "Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
+      "name": "Vietnam Hosting — Apache CouchDB 3.5",
+      "description": "Apache CouchDB 3.5 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
       "category": "databases",
       "icon": "couchdb",
       "version": "1.0.0",
       "supported_versions": [
-        "3.4"
+        "3.5"
       ],
       "supported_architectures": [
         "amd64",
@@ -62,7 +62,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "CouchDB 3.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.4"
+        "CouchDB 3.5 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.5"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -82,17 +82,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "influxdb",
-      "name": "Vietnam Hosting — InfluxDB 2.7",
-      "description": "InfluxDB 2.7 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
+      "name": "Vietnam Hosting — InfluxDB 2.10",
+      "description": "InfluxDB 2.10 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
       "category": "databases",
       "icon": "influxdb",
       "version": "1.0.0",
       "supported_versions": [
-        "2.7"
+        "2.10"
       ],
       "supported_architectures": [
         "amd64",
@@ -103,7 +103,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "InfluxDB 2.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:influxdb_2.7"
+        "InfluxDB 2.10 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:influxdb_2.10"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -123,17 +123,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "mariadb",
-      "name": "Vietnam Hosting — MariaDB 11.4 LTS",
-      "description": "Unprivileged MariaDB 11.4 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
+      "name": "Vietnam Hosting — MariaDB 11.8 LTS",
+      "description": "Unprivileged MariaDB 11.8 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
       "category": "databases",
       "icon": "mariadb",
       "version": "1.0.0",
       "supported_versions": [
-        "11.4 LTS"
+        "11.8 LTS"
       ],
       "supported_architectures": [
         "amd64",
@@ -144,9 +144,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "MariaDB 11.4 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+        "MariaDB 11.8 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.8",
+        "MariaDB 11.8 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:mariadb_11.8"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -164,17 +165,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "meilisearch",
-      "name": "Vietnam Hosting — Meilisearch 1.13",
-      "description": "Fast typo-tolerant Meilisearch 1.13 search engine running in production mode with mandatory master key.",
+      "name": "Vietnam Hosting — Meilisearch 1.59",
+      "description": "Fast typo-tolerant Meilisearch 1.59 search engine running in production mode with mandatory master key.",
       "category": "databases",
       "icon": "meilisearch",
       "version": "1.0.0",
       "supported_versions": [
-        "1.13"
+        "1.59"
       ],
       "supported_architectures": [
         "amd64",
@@ -185,7 +186,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Meilisearch 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.13"
+        "Meilisearch 1.59 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.59"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -205,7 +206,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "mongodb",
@@ -226,9 +227,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "MongoDB 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mongodb_8"
+        "MongoDB 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mongodb_8",
+        "MongoDB 8.0 (Official Yolk)": "ghcr.io/pterodactyl/yolks:mongodb_8"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -246,7 +248,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "mysql",
@@ -287,16 +289,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "postgresql",
-      "name": "Vietnam Hosting — PostgreSQL 17",
-      "description": "Unprivileged PostgreSQL 17 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.",
+      "name": "Vietnam Hosting — PostgreSQL 18",
+      "description": "Unprivileged PostgreSQL 18 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.",
       "category": "databases",
       "icon": "postgresql",
       "version": "1.0.0",
       "supported_versions": [
+        "18",
         "17"
       ],
       "supported_architectures": [
@@ -308,9 +311,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "PostgreSQL 17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:postgresql_17"
+        "PostgreSQL 18 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:postgresql_18",
+        "PostgreSQL 17 (Official Yolk)": "ghcr.io/pterodactyl/yolks:postgres_17"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -328,17 +332,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "qdrant",
       "name": "Vietnam Hosting — Qdrant Vector Database",
-      "description": "High-performance Qdrant 1.13 vector similarity search engine with API key authentication and snapshot storage.",
+      "description": "High-performance Qdrant 1.20 vector similarity search engine with API key authentication and snapshot storage.",
       "category": "databases",
       "icon": "qdrant",
       "version": "1.0.0",
       "supported_versions": [
-        "1.13"
+        "1.20"
       ],
       "supported_architectures": [
         "amd64",
@@ -349,7 +353,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Qdrant 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.13"
+        "Qdrant 1.20 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:qdrant_1.20"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -369,17 +373,18 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "redis",
-      "name": "Vietnam Hosting — Redis 7.4",
-      "description": "Unprivileged Redis 7.4 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
+      "name": "Vietnam Hosting — Redis 8.6",
+      "description": "Unprivileged Redis 8.6 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
       "category": "databases",
       "icon": "redis",
       "version": "1.0.0",
       "supported_versions": [
-        "7.4"
+        "8.6",
+        "7.x"
       ],
       "supported_architectures": [
         "amd64",
@@ -390,9 +395,10 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Redis 7.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_7.4"
+        "Redis 8.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_8.6",
+        "Redis 7 (Official Yolk)": "ghcr.io/pterodactyl/yolks:redis_7"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -410,7 +416,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "sqlite-workspace",
@@ -451,17 +457,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "timescaledb",
-      "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 17)",
-      "description": "PostgreSQL 17 with TimescaleDB hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
+      "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 18)",
+      "description": "PostgreSQL 18 with TimescaleDB 2.31 hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
       "category": "databases",
       "icon": "timescaledb",
       "version": "1.0.0",
       "supported_versions": [
-        "2.18 (PostgreSQL 17)"
+        "2.31 (PostgreSQL 18)"
       ],
       "supported_architectures": [
         "amd64",
@@ -472,7 +478,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "TimescaleDB PG17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+        "TimescaleDB PG18 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -492,17 +498,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "typesense",
-      "name": "Vietnam Hosting — Typesense 28.0",
-      "description": "Open-source in-memory search engine Typesense 28.0 with mandatory API key and persistent data directory.",
+      "name": "Vietnam Hosting — Typesense 30.2",
+      "description": "Open-source in-memory search engine Typesense 30.2 with mandatory API key and persistent data directory.",
       "category": "databases",
       "icon": "typesense",
       "version": "1.0.0",
       "supported_versions": [
-        "28.0"
+        "30.2"
       ],
       "supported_architectures": [
         "amd64",
@@ -513,7 +519,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Typesense 28.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:typesense_28"
+        "Typesense 30.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:typesense_30"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -533,17 +539,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "valkey",
-      "name": "Vietnam Hosting — Valkey 8.1 (BSD Open-Source)",
-      "description": "Linux Foundation Valkey 8.1 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
+      "name": "Vietnam Hosting — Valkey 9.2 (BSD Open-Source)",
+      "description": "Linux Foundation Valkey 9.2 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
       "category": "databases",
       "icon": "valkey",
       "version": "1.0.0",
       "supported_versions": [
-        "8.1"
+        "9.2"
       ],
       "supported_architectures": [
         "amd64",
@@ -554,7 +560,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Valkey 8.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_8.1"
+        "Valkey 9.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_9.2"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -574,7 +580,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Vietnam Hosting — InfluxDB 2.7
+# Vietnam Hosting — InfluxDB 2.10
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `influxdb` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-InfluxDB 2.7 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.
+InfluxDB 2.10 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.
 
-- **Phiên bản hỗ trợ:** 2.7
+- **Phiên bản hỗ trợ:** 2.10
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ InfluxDB 2.7 time-series database running unprivileged with BoltDB/TSM storage u
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| InfluxDB 2.7 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:influxdb_2.7` |
+| InfluxDB 2.10 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:influxdb_2.10` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/influxdb/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

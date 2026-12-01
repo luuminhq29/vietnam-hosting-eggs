@@ -1,4 +1,4 @@
-# Vietnam Hosting — Apache CouchDB 3.4
+# Vietnam Hosting — Apache CouchDB 3.5
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `couchdb` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.
+Apache CouchDB 3.5 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.
 
-- **Phiên bản hỗ trợ:** 3.4
+- **Phiên bản hỗ trợ:** 3.5
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandato
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| CouchDB 3.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:couchdb_3.4` |
+| CouchDB 3.5 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:couchdb_3.5` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/couchdb/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

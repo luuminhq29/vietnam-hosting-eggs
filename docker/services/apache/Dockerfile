@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — Apache HTTP Server 2.4 Rootless
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM httpd:2.4-bookworm
+FROM httpd:2.4-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Apache HTTP Server 2.4 Rootless" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

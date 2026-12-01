@@ -4,13 +4,14 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Elixir Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Elixir 1.18 (Erlang/OTP 27) runtime with Mix, Hex, and Phoenix web/bot application support.",
+  "description": "Elixir 1.19 (Erlang/OTP 28) runtime with Mix, Hex, and Phoenix web/bot application support.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:elixir_1.18"
+    "ghcr.io/pterodactyl/yolks:elixir_latest",
+    "ghcr.io/luuminhq29/yolks:elixir_1.19"
   ],
   "startup": "export MIX_ENV=\"${MIX_ENV}\" PORT=\"{{SERVER_PORT}}\"; if [[ -f mix.exs ]]; then mix local.hex --force && mix local.rebar --force && mix deps.get && exec mix \"${MIX_TASK}\"; else exec elixir \"${MAIN_FILE}\"; fi",
   "config": {

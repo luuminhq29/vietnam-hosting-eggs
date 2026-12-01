@@ -20,10 +20,11 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
+    ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
     ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11",
-    ".NET 9.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_9",
-    ".NET 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_8"
+    ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
+    ".NET 9.0 Legacy (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_9",
+    ".NET 8.0 Legacy (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_8"
   },
   "custom_docker_images": {
     ".NET 10.0 LTS": "ghcr.io/luuminhq29/yolks:dotnet_10",
@@ -32,7 +33,7 @@
     ".NET 8.0": "ghcr.io/luuminhq29/yolks:dotnet_8"
   },
   "dockerfile_path": "docker/languages/dotnet/10/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": true,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -55,7 +56,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://dotnet.microsoft.com",
   "eula_required": false,

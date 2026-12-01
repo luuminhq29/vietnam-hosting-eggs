@@ -12,7 +12,7 @@ Unprivileged MongoDB 8.0 document database with WiredTiger cache cap respecting 
 - **Phiên bản hỗ trợ:** 8.0
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://www.mongodb.com (Giấy phép: `SSPL-1.0`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -30,6 +30,7 @@ Unprivileged MongoDB 8.0 document database with WiredTiger cache cap respecting 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
 | MongoDB 8.0 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:mongodb_8` |
+| MongoDB 8.0 (Official Yolk) | `ghcr.io/pterodactyl/yolks:mongodb_8` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/mongodb/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

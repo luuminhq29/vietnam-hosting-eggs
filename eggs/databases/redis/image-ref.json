@@ -4,16 +4,18 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/services/redis/Dockerfile",
   "docker_images": {
-    "Redis 7.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_7.4"
+    "Redis 8.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:redis_8.6",
+    "Redis 7 (Official Yolk)": "ghcr.io/pterodactyl/yolks:redis_7"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:redis_7.4"
+    "ghcr.io/luuminhq29/yolks:redis_8.6",
+    "ghcr.io/pterodactyl/yolks:redis_7"
   ],
   "custom_ghcr_targets": {
-    "Redis 7.4": "ghcr.io/luuminhq29/yolks:redis_7.4"
+    "Redis 8.6": "ghcr.io/luuminhq29/yolks:redis_8.6"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Secure-by-default Deno JavaScript & TypeScript runtime with configurable filesystem/network permission flags.
+Secure-by-default Deno 2.9 JavaScript & TypeScript runtime with configurable filesystem/network permission flags.
 
-- **Phiên bản hỗ trợ:** 2.2
+- **Phiên bản hỗ trợ:** 2.9
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Secure-by-default Deno JavaScript & TypeScript runtime with configurable filesys
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Deno 2.2 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:deno_2` |
+| Deno 2.9 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:deno_2` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/deno/2/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

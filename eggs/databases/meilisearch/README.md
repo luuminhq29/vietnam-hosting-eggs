@@ -1,4 +1,4 @@
-# Vietnam Hosting — Meilisearch 1.13
+# Vietnam Hosting — Meilisearch 1.59
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `meilisearch` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Fast typo-tolerant Meilisearch 1.13 search engine running in production mode with mandatory master key.
+Fast typo-tolerant Meilisearch 1.59 search engine running in production mode with mandatory master key.
 
-- **Phiên bản hỗ trợ:** 1.13
+- **Phiên bản hỗ trợ:** 1.59
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Fast typo-tolerant Meilisearch 1.13 search engine running in production mode wit
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Meilisearch 1.13 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:meilisearch_1.13` |
+| Meilisearch 1.59 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:meilisearch_1.59` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/meilisearch/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

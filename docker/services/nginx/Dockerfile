@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Nginx 1.28 Rootless Web Server
+# Vietnam Hosting Universal Docker Image — Nginx 1.30 Rootless Web Server
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM nginx:1.28-bookworm
+FROM nginx:1.30-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Nginx 1.28 Rootless Web Server" \
+      org.opencontainers.image.title="Vietnam Hosting — Nginx 1.30 Rootless Web Server" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

@@ -4,13 +4,13 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Zig Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Zig 0.14 systems programming runtime with `zig build` ReleaseSafe support.",
+  "description": "Zig 0.17 systems programming runtime with `zig build` ReleaseSafe support.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:zig_0.14"
+    "ghcr.io/luuminhq29/yolks:zig_0.17"
   ],
   "startup": "if [[ -f build.zig ]]; then zig build -Doptimize=ReleaseSafe && exec \"./zig-out/bin/${BIN_NAME}\"; else exec zig run \"${MAIN_FILE}\"; fi",
   "config": {

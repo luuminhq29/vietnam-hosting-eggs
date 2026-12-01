@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Julia 1.11
+# Vietnam Hosting Universal Docker Image — Julia 1.12
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM julia:1.11-bookworm
+FROM julia:1.12-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Julia 1.11" \
+      org.opencontainers.image.title="Vietnam Hosting — Julia 1.12" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

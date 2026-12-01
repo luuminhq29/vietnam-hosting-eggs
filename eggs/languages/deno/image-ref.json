@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/languages/deno/2/Dockerfile",
   "docker_images": {
-    "Deno 2.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
+    "Deno 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
   },
   "ptdl_v1_images": [
     "ghcr.io/luuminhq29/yolks:deno_2"
   ],
   "custom_ghcr_targets": {
-    "Deno 2.2": "ghcr.io/luuminhq29/yolks:deno_2"
+    "Deno 2.9": "ghcr.io/luuminhq29/yolks:deno_2"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

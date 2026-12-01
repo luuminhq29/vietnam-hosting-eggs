@@ -42,17 +42,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "bun",
       "name": "Vietnam Hosting — Bun Hosting",
-      "description": "High-performance Bun JavaScript & TypeScript runtime with built-in Bun package manager.",
+      "description": "High-performance Bun 1.4 JavaScript & TypeScript runtime with built-in Bun package manager.",
       "category": "languages",
       "icon": "bun",
       "version": "1.0.0",
       "supported_versions": [
-        "1.2"
+        "1.4"
       ],
       "supported_architectures": [
         "amd64",
@@ -63,9 +63,10 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Bun 1.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.2"
+        "Bun Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:bun_latest",
+        "Bun 1.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.4"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -83,7 +84,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "c-cpp",
@@ -124,17 +125,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "dart",
       "name": "Vietnam Hosting — Dart Hosting",
-      "description": "Dart 3.7 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.",
+      "description": "Dart 3.14 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.",
       "category": "languages",
       "icon": "dart",
       "version": "1.0.0",
       "supported_versions": [
-        "3.7"
+        "3.14"
       ],
       "supported_architectures": [
         "amd64",
@@ -145,9 +146,10 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Dart 3.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.7"
+        "Dart Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:dart_stable",
+        "Dart 3.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.14"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -165,17 +167,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "deno",
       "name": "Vietnam Hosting — Deno Hosting",
-      "description": "Secure-by-default Deno JavaScript & TypeScript runtime with configurable filesystem/network permission flags.",
+      "description": "Secure-by-default Deno 2.9 JavaScript & TypeScript runtime with configurable filesystem/network permission flags.",
       "category": "languages",
       "icon": "deno",
       "version": "1.0.0",
       "supported_versions": [
-        "2.2"
+        "2.9"
       ],
       "supported_architectures": [
         "amd64",
@@ -186,7 +188,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Deno 2.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
+        "Deno 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -206,7 +208,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "dotnet",
@@ -230,12 +232,13 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
+        ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
         ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11",
-        ".NET 9.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_9",
-        ".NET 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_8"
+        ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
+        ".NET 9.0 Legacy (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_9",
+        ".NET 8.0 Legacy (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_8"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -253,17 +256,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "elixir",
       "name": "Vietnam Hosting — Elixir Hosting",
-      "description": "Elixir 1.18 (Erlang/OTP 27) runtime with Mix, Hex, and Phoenix web/bot application support.",
+      "description": "Elixir 1.19 (Erlang/OTP 28) runtime with Mix, Hex, and Phoenix web/bot application support.",
       "category": "languages",
       "icon": "elixir",
       "version": "1.0.0",
       "supported_versions": [
-        "1.18 (OTP 27)"
+        "1.19 (OTP 28)"
       ],
       "supported_architectures": [
         "amd64",
@@ -274,9 +277,10 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Elixir 1.18 OTP 27 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:elixir_1.18"
+        "Elixir Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:elixir_latest",
+        "Elixir 1.19 OTP 28 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:elixir_1.19"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -294,17 +298,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "erlang",
       "name": "Vietnam Hosting — Erlang Hosting",
-      "description": "Erlang/OTP 27 runtime with rebar3 for concurrent distributed services and messaging backends.",
+      "description": "Erlang/OTP 28 runtime with rebar3 for concurrent distributed services and messaging backends.",
       "category": "languages",
       "icon": "erlang",
       "version": "1.0.0",
       "supported_versions": [
-        "OTP 27"
+        "OTP 28"
       ],
       "supported_architectures": [
         "amd64",
@@ -315,7 +319,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Erlang/OTP 27 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:erlang_27"
+        "Erlang/OTP 28 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:erlang_28"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -335,19 +339,18 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "go",
       "name": "Vietnam Hosting — Go Hosting",
-      "description": "Golang runtime with Go Modules (`go.mod`) auto-detection, static binary compilation, and web/API/bot support.",
+      "description": "Golang 1.25/1.26 runtime with Go Modules (`go.mod`) auto-detection, static binary compilation, and web/API/bot support.",
       "category": "languages",
       "icon": "go",
       "version": "1.0.0",
       "supported_versions": [
-        "1.23",
-        "1.24",
-        "1.25"
+        "1.25",
+        "1.26"
       ],
       "supported_architectures": [
         "amd64",
@@ -358,9 +361,10 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-        "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25",
-        "Go 1.24 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.24"
+        "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+        "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+        "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26",
+        "Go 1.25 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.25"
       },
       "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
@@ -380,17 +384,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "haskell",
       "name": "Vietnam Hosting — Haskell Hosting",
-      "description": "Haskell GHC 9.10 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
+      "description": "Haskell GHC 9.14 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
       "category": "languages",
       "icon": "haskell",
       "version": "1.0.0",
       "supported_versions": [
-        "GHC 9.10"
+        "GHC 9.14"
       ],
       "supported_architectures": [
         "amd64",
@@ -401,7 +405,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Haskell GHC 9.10 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.10"
+        "Haskell GHC 9.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.14"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -421,7 +425,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "java",
@@ -470,17 +474,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "julia",
       "name": "Vietnam Hosting — Julia Hosting",
-      "description": "Julia 1.11 scientific computing and web/API runtime with Project.toml environment isolation.",
+      "description": "Julia 1.12 scientific computing and web/API runtime with Project.toml environment isolation.",
       "category": "languages",
       "icon": "julia",
       "version": "1.0.0",
       "supported_versions": [
-        "1.11"
+        "1.12"
       ],
       "supported_architectures": [
         "amd64",
@@ -491,7 +495,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Julia 1.11 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:julia_1.11"
+        "Julia 1.12 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:julia_1.12"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -511,17 +515,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "kotlin",
       "name": "Vietnam Hosting — Kotlin Hosting",
-      "description": "Kotlin 2.1 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
+      "description": "Kotlin 2.4 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
       "category": "languages",
       "icon": "kotlin",
       "version": "1.0.0",
       "supported_versions": [
-        "2.1 (JDK 21)"
+        "2.4 (JDK 21)"
       ],
       "supported_architectures": [
         "amd64",
@@ -532,7 +536,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Kotlin 2.1 + JDK 21 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:kotlin_2.1"
+        "Kotlin 2.4 + JDK 21 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:kotlin_2.4"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -552,7 +556,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "lua",
@@ -593,7 +597,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "luajit",
@@ -634,7 +638,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "nodejs",
@@ -681,17 +685,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "perl",
       "name": "Vietnam Hosting — Perl Hosting",
-      "description": "Perl 5.40 runtime with cpanm and local::lib user-space module management.",
+      "description": "Perl 5.44 runtime with cpanm and local::lib user-space module management.",
       "category": "languages",
       "icon": "perl",
       "version": "1.0.0",
       "supported_versions": [
-        "5.40"
+        "5.44"
       ],
       "supported_architectures": [
         "amd64",
@@ -702,7 +706,7 @@
       "minimum_disk_mb": 512,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Perl 5.40 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.40"
+        "Perl 5.44 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.44"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -722,7 +726,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "php",
@@ -769,17 +773,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "powershell",
       "name": "Vietnam Hosting — PowerShell Hosting",
-      "description": "Cross-platform PowerShell 7.5 runtime for automation scripts, API integrations, and scheduled DevOps jobs.",
+      "description": "Cross-platform PowerShell 7.7 runtime (multi-arch AMD64 & ARM64) for automation scripts, API integrations, and scheduled DevOps jobs.",
       "category": "languages",
       "icon": "powershell",
       "version": "1.0.0",
       "supported_versions": [
-        "7.5"
+        "7.7"
       ],
       "supported_architectures": [
         "amd64",
@@ -790,7 +794,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "PowerShell 7.5 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:powershell_7.5"
+        "PowerShell 7.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:powershell_7.7"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -810,7 +814,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "python",
@@ -859,17 +863,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "r-lang",
       "name": "Vietnam Hosting — R Language Hosting",
-      "description": "R 4.4 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.",
+      "description": "R 4.6 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.",
       "category": "languages",
       "icon": "r",
       "version": "1.0.0",
       "supported_versions": [
-        "4.4"
+        "4.6"
       ],
       "supported_architectures": [
         "amd64",
@@ -880,7 +884,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "R 4.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:r_4.4"
+        "R 4.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:r_4.6"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -900,17 +904,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "ruby",
       "name": "Vietnam Hosting — Ruby Hosting",
-      "description": "Ruby 3.4 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.",
+      "description": "Ruby 4.0 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.",
       "category": "languages",
       "icon": "ruby",
       "version": "1.0.0",
       "supported_versions": [
-        "3.4"
+        "4.0"
       ],
       "supported_architectures": [
         "amd64",
@@ -921,7 +925,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Ruby 3.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ruby_3.4"
+        "Ruby 4.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ruby_4.0"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -941,17 +945,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "rust",
       "name": "Vietnam Hosting — Rust Hosting",
-      "description": "Rust Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.",
+      "description": "Rust 1.99 Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.",
       "category": "languages",
       "icon": "rust",
       "version": "1.0.0",
       "supported_versions": [
-        "Stable (1.86)",
+        "Stable (1.99)",
         "Nightly"
       ],
       "supported_architectures": [
@@ -963,10 +967,11 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
+        "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+        "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable",
         "Rust Nightly (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_nightly"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -984,17 +989,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "scala",
       "name": "Vietnam Hosting — Scala Hosting",
-      "description": "Scala 3 & sbt runtime on Eclipse Temurin JDK 21 with memory-capped JVM execution.",
+      "description": "Scala 3.10 & sbt runtime on Eclipse Temurin JDK 21 with memory-capped JVM execution.",
       "category": "languages",
       "icon": "scala",
       "version": "1.0.0",
       "supported_versions": [
-        "3.6 (JDK 21)"
+        "3.10 (JDK 21)"
       ],
       "supported_architectures": [
         "amd64",
@@ -1025,17 +1030,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "swift",
       "name": "Vietnam Hosting — Swift Hosting",
-      "description": "Server-side Swift 6.1 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.",
+      "description": "Server-side Swift 6.4 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.",
       "category": "languages",
       "icon": "swift",
       "version": "1.0.0",
       "supported_versions": [
-        "6.1"
+        "6.4"
       ],
       "supported_architectures": [
         "amd64",
@@ -1046,7 +1051,7 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Swift 6.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.1"
+        "Swift 6.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.4"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -1066,17 +1071,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "zig",
       "name": "Vietnam Hosting — Zig Hosting",
-      "description": "Zig 0.14 systems programming runtime with `zig build` ReleaseSafe support.",
+      "description": "Zig 0.17 systems programming runtime with `zig build` ReleaseSafe support.",
       "category": "languages",
       "icon": "zig",
       "version": "1.0.0",
       "supported_versions": [
-        "0.14.0"
+        "0.17.1"
       ],
       "supported_architectures": [
         "amd64",
@@ -1087,7 +1092,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Zig 0.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:zig_0.14"
+        "Zig 0.17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:zig_0.17"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -1107,7 +1112,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

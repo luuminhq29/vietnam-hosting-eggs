@@ -1,12 +1,12 @@
 {
   "id": "ruby",
   "name": "Vietnam Hosting — Ruby Hosting",
-  "description": "Ruby 3.4 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.",
+  "description": "Ruby 4.0 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.",
   "category": "languages",
   "icon": "ruby",
   "version": "1.0.0",
   "supported_versions": [
-    "3.4"
+    "4.0"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Ruby 3.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ruby_3.4"
+    "Ruby 4.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ruby_4.0"
   },
   "custom_docker_images": {
-    "Ruby 3.4": "ghcr.io/luuminhq29/yolks:ruby_3.4"
+    "Ruby 4.0": "ghcr.io/luuminhq29/yolks:ruby_4.0"
   },
   "dockerfile_path": "docker/languages/ruby/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "BSD-2-Clause",
   "upstream_url": "https://www.ruby-lang.org",
   "eula_required": false,

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Lightweight Rust Bitwarden-compatible Vaultwarden server (must be fronted by HTTPS reverse proxy for WebCrypto).
+Lightweight Rust Bitwarden-compatible Vaultwarden 1.37 server (must be fronted by HTTPS reverse proxy for WebCrypto).
 
-- **Phiên bản hỗ trợ:** 1.33
+- **Phiên bản hỗ trợ:** 1.37
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Lightweight Rust Bitwarden-compatible Vaultwarden server (must be fronted by HTT
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Vaultwarden 1.33 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:vaultwarden_1.33` |
+| Vaultwarden 1.37 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:vaultwarden_1.37` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/vaultwarden/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

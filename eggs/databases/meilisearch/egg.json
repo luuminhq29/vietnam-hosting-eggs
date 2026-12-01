@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
-  "name": "Vietnam Hosting — Meilisearch 1.13",
+  "exported_at": "2026-12-01T00:00:00+00:00",
+  "name": "Vietnam Hosting — Meilisearch 1.59",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Fast typo-tolerant Meilisearch 1.13 search engine running in production mode with mandatory master key.",
+  "description": "Fast typo-tolerant Meilisearch 1.59 search engine running in production mode with mandatory master key.",
   "features": null,
   "docker_images": {
-    "Meilisearch 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.13"
+    "Meilisearch 1.59 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.59"
   },
   "file_denylist": [],
   "startup": "mkdir -p /home/container/data.ms /home/container/dumps /home/container/snapshots; if [[ ! -f /home/container/.master_key ]]; then   KEY=\"${MEILI_MASTER_KEY:-$(openssl rand -hex 24)}\"; printf \"%s\" \"${KEY}\" > /home/container/.master_key; chmod 600 /home/container/.master_key; fi; exec meilisearch --env production --no-analytics --http-addr \"${BIND_ADDRESS}:{{SERVER_PORT}}\" --db-path /home/container/data.ms --dump-dir /home/container/dumps --snapshot-dir /home/container/snapshots --master-key \"$(cat /home/container/.master_key)\"",
@@ -22,7 +22,7 @@
   },
   "scripts": {
     "installation": {
-      "script": "#!/usr/bin/env bash\n# ==============================================================================\n# Vietnam Hosting — Egg Installation Script Template\n# Egg: Vietnam Hosting — Meilisearch 1.13 (meilisearch)\n# Website: https://vietnam-hosting.net\n# ==============================================================================\nset -euo pipefail\n\nSERVER_DIR=\"/mnt/server\"\nINSTALL_MARKER=\"${SERVER_DIR}/.vnh_installed\"\nmkdir -p \"${SERVER_DIR}\"\ncd \"${SERVER_DIR}\"\n\nif [[ -f \"${INSTALL_MARKER}\" ]]; then\n    echo \"[VNH][INSTALL] Reinstall detected for Vietnam Hosting — Meilisearch 1.13. Preserving user data.\"\n    VNH_REINSTALL=1\nelse\n    echo \"[VNH][INSTALL] First-time installation for Vietnam Hosting — Meilisearch 1.13.\"\n    VNH_REINSTALL=0\nfi\n\nmkdir -p /mnt/server/data.ms /mnt/server/dumps /mnt/server/snapshots\n\n{\n    printf 'egg_id=%s\\n' \"meilisearch\"\n    printf 'version=%s\\n' \"1.0.0\"\n    printf 'installed_at=%s\\n' \"$(date -u +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || printf 'unknown')\"\n} > \"${INSTALL_MARKER}\"\n\necho \"[VNH][INSTALL] Completed installation for Vietnam Hosting — Meilisearch 1.13.\"\n",
+      "script": "#!/usr/bin/env bash\n# ==============================================================================\n# Vietnam Hosting — Egg Installation Script Template\n# Egg: Vietnam Hosting — Meilisearch 1.59 (meilisearch)\n# Website: https://vietnam-hosting.net\n# ==============================================================================\nset -euo pipefail\n\nSERVER_DIR=\"/mnt/server\"\nINSTALL_MARKER=\"${SERVER_DIR}/.vnh_installed\"\nmkdir -p \"${SERVER_DIR}\"\ncd \"${SERVER_DIR}\"\n\nif [[ -f \"${INSTALL_MARKER}\" ]]; then\n    echo \"[VNH][INSTALL] Reinstall detected for Vietnam Hosting — Meilisearch 1.59. Preserving user data.\"\n    VNH_REINSTALL=1\nelse\n    echo \"[VNH][INSTALL] First-time installation for Vietnam Hosting — Meilisearch 1.59.\"\n    VNH_REINSTALL=0\nfi\n\nmkdir -p /mnt/server/data.ms /mnt/server/dumps /mnt/server/snapshots\n\n{\n    printf 'egg_id=%s\\n' \"meilisearch\"\n    printf 'version=%s\\n' \"1.0.0\"\n    printf 'installed_at=%s\\n' \"$(date -u +%Y-%m-%dT%H:%M:%SZ 2>/dev/null || printf 'unknown')\"\n} > \"${INSTALL_MARKER}\"\n\necho \"[VNH][INSTALL] Completed installation for Vietnam Hosting — Meilisearch 1.59.\"\n",
       "container": "ghcr.io/parkervcp/installers:debian",
       "entrypoint": "bash"
     }

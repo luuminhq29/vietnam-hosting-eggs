@@ -4,13 +4,15 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/services/mongodb/Dockerfile",
   "docker_images": {
-    "MongoDB 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mongodb_8"
+    "MongoDB 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mongodb_8",
+    "MongoDB 8.0 (Official Yolk)": "ghcr.io/pterodactyl/yolks:mongodb_8"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:mongodb_8"
+    "ghcr.io/luuminhq29/yolks:mongodb_8",
+    "ghcr.io/pterodactyl/yolks:mongodb_8"
   ],
   "custom_ghcr_targets": {
     "MongoDB 8.0": "ghcr.io/luuminhq29/yolks:mongodb_8"

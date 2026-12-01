@@ -1,4 +1,4 @@
-# Vietnam Hosting — MariaDB 11.4 LTS
+# Vietnam Hosting — MariaDB 11.8 LTS
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `mariadb` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Unprivileged MariaDB 11.4 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.
+Unprivileged MariaDB 11.8 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.
 
-- **Phiên bản hỗ trợ:** 11.4 LTS
+- **Phiên bản hỗ trợ:** 11.8 LTS
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://mariadb.org (Giấy phép: `GPL-2.0`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Unprivileged MariaDB 11.4 LTS container with idempotent initialization, least-pr
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| MariaDB 11.4 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:mariadb_11.4` |
+| MariaDB 11.8 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:mariadb_11.8` |
+| MariaDB 11.8 LTS (Official Yolk) | `ghcr.io/pterodactyl/yolks:mariadb_11.8` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/mariadb/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

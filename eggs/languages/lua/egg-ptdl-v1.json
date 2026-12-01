@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Lua Hosting",
   "author": "eggs@vietnam-hosting.net",
   "description": "Lua 5.4 runtime with LuaRocks package manager for scripts, automation, and lightweight services.",

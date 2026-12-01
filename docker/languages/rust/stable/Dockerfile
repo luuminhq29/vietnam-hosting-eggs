@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Rust Stable
+# Vietnam Hosting Universal Docker Image — Rust 1.99 Stable
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM rust:1.86-slim-bookworm
+FROM rust:1.99-slim-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Rust Stable" \
+      org.opencontainers.image.title="Vietnam Hosting — Rust 1.99 Stable" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

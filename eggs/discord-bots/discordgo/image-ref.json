@@ -5,17 +5,19 @@
     "PTDL_v2"
   ],
   "image_source": "hybrid_official_and_ghcr",
-  "dockerfile_path": "docker/languages/go/1.25/Dockerfile",
+  "dockerfile_path": "docker/languages/go/1.26/Dockerfile",
   "docker_images": {
-    "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-    "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25"
+    "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+    "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+    "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26"
   },
   "ptdl_v1_images": [
-    "ghcr.io/pterodactyl/yolks:go_1.23",
-    "ghcr.io/luuminhq29/yolks:go_1.25"
+    "ghcr.io/pterodactyl/yolks:go_1.26",
+    "ghcr.io/pterodactyl/yolks:go_1.25",
+    "ghcr.io/luuminhq29/yolks:go_1.26"
   ],
   "custom_ghcr_targets": {
-    "Go 1.25": "ghcr.io/luuminhq29/yolks:go_1.25"
+    "Go 1.26": "ghcr.io/luuminhq29/yolks:go_1.26"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

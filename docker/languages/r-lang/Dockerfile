@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — R Language 4.4
+# Vietnam Hosting Universal Docker Image — R Language 4.6
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM r-base:4.4.3
+FROM r-base:4.6.2
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — R Language 4.4" \
+      org.opencontainers.image.title="Vietnam Hosting — R Language 4.6" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

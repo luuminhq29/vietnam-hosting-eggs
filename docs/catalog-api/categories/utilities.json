@@ -43,7 +43,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "backup-worker",
@@ -85,7 +85,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "queue-worker",
@@ -128,7 +128,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "sftp-storage",
@@ -170,7 +170,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "webhook-receiver",
@@ -211,7 +211,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

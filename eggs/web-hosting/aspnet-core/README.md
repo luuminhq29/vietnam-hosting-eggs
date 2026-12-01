@@ -12,7 +12,7 @@ Production ASP.NET Core Kestrel hosting on .NET 10 LTS / 11 STS bound to http://
 - **Phiên bản hỗ trợ:** .NET 8.0, .NET 10.0 LTS, .NET 11.0 STS
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://dotnet.microsoft.com/apps/aspnet (Giấy phép: `MIT`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,6 +29,7 @@ Production ASP.NET Core Kestrel hosting on .NET 10 LTS / 11 STS bound to http://
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
+| .NET 10.0 LTS (Official Yolk) | `ghcr.io/pterodactyl/yolks:dotnet_10` |
 | .NET 10.0 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dotnet_10` |
 | .NET 11.0 STS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dotnet_11` |
 

@@ -1,12 +1,12 @@
 {
   "id": "rabbitmq",
-  "name": "Vietnam Hosting — RabbitMQ 4.0",
-  "description": "Enterprise RabbitMQ 4.0 AMQP message broker with container-scoped mnesia data and management plugin.",
+  "name": "Vietnam Hosting — RabbitMQ 4.3",
+  "description": "Enterprise RabbitMQ 4.3 AMQP message broker with container-scoped mnesia data and management plugin.",
   "category": "applications",
   "icon": "rabbitmq",
   "version": "1.0.0",
   "supported_versions": [
-    "4.0"
+    "4.3"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "RabbitMQ 4.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rabbitmq_4.0"
+    "RabbitMQ 4.3 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rabbitmq_4.3"
   },
   "custom_docker_images": {
-    "RabbitMQ 4.0": "ghcr.io/luuminhq29/yolks:rabbitmq_4.0"
+    "RabbitMQ 4.3": "ghcr.io/luuminhq29/yolks:rabbitmq_4.3"
   },
   "dockerfile_path": "docker/services/rabbitmq/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MPL-2.0",
   "upstream_url": "https://www.rabbitmq.com",
   "eula_required": false,

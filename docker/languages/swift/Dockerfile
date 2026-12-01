@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Swift 6.1 (Ubuntu 24.04)
+# Vietnam Hosting Universal Docker Image — Swift 6.4 (Ubuntu 24.04)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM swift:6.1-noble
+FROM swift:6.4-noble
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Swift 6.1 (Ubuntu 24.04)" \
+      org.opencontainers.image.title="Vietnam Hosting — Swift 6.4 (Ubuntu 24.04)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

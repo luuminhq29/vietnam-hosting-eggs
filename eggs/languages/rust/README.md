@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Rust Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.
+Rust 1.99 Stable & Nightly hosting with Cargo.toml auto-detection, release compilation, and CPU-safe CARGO_BUILD_JOBS throttling.
 
-- **Phiên bản hỗ trợ:** Stable (1.86), Nightly
+- **Phiên bản hỗ trợ:** Stable (1.99), Nightly
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://www.rust-lang.org (Giấy phép: `MIT OR Apache-2.0`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Rust Stable & Nightly hosting with Cargo.toml auto-detection, release compilatio
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Rust Stable 1.86 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:rust_stable` |
+| Rust Stable (Official Yolk) | `ghcr.io/pterodactyl/yolks:rust_latest` |
+| Rust Stable 1.99 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:rust_stable` |
 | Rust Nightly (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:rust_nightly` |
 
 > [!IMPORTANT]

@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — PocketMine-MP",
   "author": "eggs@vietnam-hosting.net",
   "description": "Open-source PHP-based Bedrock server software (PocketMine-MP) downloaded from official GitHub Releases.",
   "features": null,
   "docker_images": {
-    "PocketMine PHP 8.3 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:pocketmine_php8.3"
+    "PocketMine PHP 8.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:pocketmine_php8.4"
   },
   "file_denylist": [],
   "startup": "exec php /home/container/PocketMine-MP.phar --no-wizard --settings.enable-dev-builds=0",

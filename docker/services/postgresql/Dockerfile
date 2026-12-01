@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — PostgreSQL 17
+# Vietnam Hosting Universal Docker Image — PostgreSQL 18
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM postgres:17-bookworm
+FROM postgres:18-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — PostgreSQL 17" \
+      org.opencontainers.image.title="Vietnam Hosting — PostgreSQL 18" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
@@ -25,7 +27,7 @@ COPY core/environment.sh core/startup.sh core/entrypoint.sh core/healthcheck.sh 
 RUN chmod 755 /opt/vnh/*.sh && echo '/opt/vnh/vps-shell.sh' >> /etc/shells
 
 ENV USER=container HOME=/home/container VNH_CORE_DIR=/opt/vnh \
-    PATH="/usr/lib/postgresql/17/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    PATH="/usr/lib/postgresql/18/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 
 USER container
 WORKDIR /home/container

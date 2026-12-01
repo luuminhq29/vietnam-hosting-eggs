@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-High-performance Qdrant 1.13 vector similarity search engine with API key authentication and snapshot storage.
+High-performance Qdrant 1.20 vector similarity search engine with API key authentication and snapshot storage.
 
-- **Phiên bản hỗ trợ:** 1.13
+- **Phiên bản hỗ trợ:** 1.20
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ High-performance Qdrant 1.13 vector similarity search engine with API key authen
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Qdrant 1.13 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:qdrant_1.13` |
+| Qdrant 1.20 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:qdrant_1.20` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/qdrant/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

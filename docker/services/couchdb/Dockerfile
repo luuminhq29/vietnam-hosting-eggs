@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Apache CouchDB 3.4
+# Vietnam Hosting Universal Docker Image — Apache CouchDB 3.5
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM couchdb:3.4
+FROM couchdb:3.5
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Apache CouchDB 3.4" \
+      org.opencontainers.image.title="Vietnam Hosting — Apache CouchDB 3.5" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

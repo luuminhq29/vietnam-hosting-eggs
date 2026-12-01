@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Scala 3 + sbt + JDK 21
+# Vietnam Hosting Universal Docker Image — Scala 3.10 + sbt + JDK 21
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM sbtscala/scala-sbt:eclipse-temurin-21.0.5_11_1.10.7_3.6.3
+FROM sbtscala/scala-sbt:eclipse-temurin-21.0.13_9_1.13.1_3.10.1
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Scala 3 + sbt + JDK 21" \
+      org.opencontainers.image.title="Vietnam Hosting — Scala 3.10 + sbt + JDK 21" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

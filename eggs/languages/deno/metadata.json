@@ -1,12 +1,12 @@
 {
   "id": "deno",
   "name": "Vietnam Hosting — Deno Hosting",
-  "description": "Secure-by-default Deno JavaScript & TypeScript runtime with configurable filesystem/network permission flags.",
+  "description": "Secure-by-default Deno 2.9 JavaScript & TypeScript runtime with configurable filesystem/network permission flags.",
   "category": "languages",
   "icon": "deno",
   "version": "1.0.0",
   "supported_versions": [
-    "2.2"
+    "2.9"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Deno 2.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
+    "Deno 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:deno_2"
   },
   "custom_docker_images": {
-    "Deno 2.2": "ghcr.io/luuminhq29/yolks:deno_2"
+    "Deno 2.9": "ghcr.io/luuminhq29/yolks:deno_2"
   },
   "dockerfile_path": "docker/languages/deno/2/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://deno.com",
   "eula_required": false,

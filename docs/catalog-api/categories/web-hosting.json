@@ -41,7 +41,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "aspnet-core",
@@ -64,10 +64,11 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
+        ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
         ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
         ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -85,7 +86,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "astro",
@@ -130,17 +131,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "caddy",
       "name": "Vietnam Hosting — Caddy Web Server",
-      "description": "Modern Caddy 2.9 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.",
+      "description": "Modern Caddy 2.11 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.",
       "category": "web-hosting",
       "icon": "caddy",
       "version": "1.0.0",
       "supported_versions": [
-        "2.9"
+        "2.11"
       ],
       "supported_architectures": [
         "amd64",
@@ -151,7 +152,7 @@
       "minimum_disk_mb": 512,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Caddy 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.9"
+        "Caddy 2.11 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.11"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -171,7 +172,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "django",
@@ -213,7 +214,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "express-js",
@@ -258,7 +259,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "fastapi",
@@ -299,7 +300,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "flask",
@@ -340,7 +341,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "go-web",
@@ -350,8 +351,8 @@
       "icon": "go",
       "version": "1.0.0",
       "supported_versions": [
-        "Go 1.23",
-        "Go 1.25"
+        "Go 1.25",
+        "Go 1.26"
       ],
       "supported_architectures": [
         "amd64",
@@ -362,8 +363,9 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-        "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25"
+        "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+        "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+        "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26"
       },
       "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
@@ -383,7 +385,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "laravel",
@@ -426,7 +428,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "nextjs",
@@ -471,17 +473,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "nginx",
       "name": "Vietnam Hosting — Nginx Web Server",
-      "description": "Customizable rootless Nginx 1.28 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.",
+      "description": "Customizable rootless Nginx 1.30 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.",
       "category": "web-hosting",
       "icon": "nginx",
       "version": "1.0.0",
       "supported_versions": [
-        "1.28"
+        "1.30"
       ],
       "supported_architectures": [
         "amd64",
@@ -492,7 +494,7 @@
       "minimum_disk_mb": 512,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Nginx 1.28 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+        "Nginx 1.30 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.30"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -512,7 +514,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "nuxtjs",
@@ -557,7 +559,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "php-fpm",
@@ -604,7 +606,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "react-production",
@@ -649,7 +651,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "rust-actix-web",
@@ -659,7 +661,7 @@
       "icon": "rust",
       "version": "1.0.0",
       "supported_versions": [
-        "Rust Stable 1.86"
+        "Rust Stable 1.99"
       ],
       "supported_architectures": [
         "amd64",
@@ -670,9 +672,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+        "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+        "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -690,7 +693,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "rust-axum",
@@ -700,7 +703,7 @@
       "icon": "rust",
       "version": "1.0.0",
       "supported_versions": [
-        "Rust Stable 1.86"
+        "Rust Stable 1.99"
       ],
       "supported_architectures": [
         "amd64",
@@ -711,9 +714,10 @@
       "minimum_disk_mb": 2048,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+        "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+        "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
       },
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "supported_schemas": [
         "PTDL_v1",
         "PTDL_v2"
@@ -731,7 +735,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "spring-boot",
@@ -776,17 +780,17 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "static-web",
       "name": "Vietnam Hosting — Static HTML/CSS/JS Hosting",
-      "description": "High-speed rootless Nginx static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.",
+      "description": "High-speed rootless Nginx 1.30 static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.",
       "category": "web-hosting",
       "icon": "html5",
       "version": "1.0.0",
       "supported_versions": [
-        "Nginx 1.28"
+        "Nginx 1.30"
       ],
       "supported_architectures": [
         "amd64",
@@ -797,7 +801,7 @@
       "minimum_disk_mb": 512,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "Nginx 1.28 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+        "Nginx 1.30 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.30"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -817,7 +821,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "sveltekit",
@@ -862,7 +866,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "vue-production",
@@ -907,7 +911,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "wordpress",
@@ -949,7 +953,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

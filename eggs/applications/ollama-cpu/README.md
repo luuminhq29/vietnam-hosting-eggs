@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-CPU-only Ollama 0.6 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).
+CPU-only Ollama 0.40 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).
 
-- **Phiên bản hỗ trợ:** 0.6.2 (CPU Only)
+- **Phiên bản hỗ trợ:** 0.40.19 (CPU Only)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ CPU-only Ollama 0.6 local LLM inference server storing models in /home/container
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Ollama CPU 0.6 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:ollama_cpu_0.6` |
+| Ollama CPU 0.40 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:ollama_cpu_0.40` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/ollama-cpu/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

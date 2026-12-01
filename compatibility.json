@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "provider": "Vietnam Hosting",
-  "generated_at": "2026-11-24T00:00:00+00:00",
+  "generated_at": "2026-12-01T00:00:00+00:00",
   "summary": {
     "total": 147,
     "amd64_supported": 147,
@@ -278,7 +278,7 @@
     },
     {
       "id": "rabbitmq",
-      "name": "Vietnam Hosting — RabbitMQ 4.0",
+      "name": "Vietnam Hosting — RabbitMQ 4.3",
       "category": "applications",
       "amd64": true,
       "arm64": true,
@@ -373,7 +373,7 @@
     },
     {
       "id": "clickhouse",
-      "name": "Vietnam Hosting — ClickHouse 25 LTS",
+      "name": "Vietnam Hosting — ClickHouse 26 LTS",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -392,7 +392,7 @@
     },
     {
       "id": "couchdb",
-      "name": "Vietnam Hosting — Apache CouchDB 3.4",
+      "name": "Vietnam Hosting — Apache CouchDB 3.5",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -411,7 +411,7 @@
     },
     {
       "id": "influxdb",
-      "name": "Vietnam Hosting — InfluxDB 2.7",
+      "name": "Vietnam Hosting — InfluxDB 2.10",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -430,7 +430,7 @@
     },
     {
       "id": "mariadb",
-      "name": "Vietnam Hosting — MariaDB 11.4 LTS",
+      "name": "Vietnam Hosting — MariaDB 11.8 LTS",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -442,14 +442,14 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
     },
     {
       "id": "meilisearch",
-      "name": "Vietnam Hosting — Meilisearch 1.13",
+      "name": "Vietnam Hosting — Meilisearch 1.59",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -480,7 +480,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -506,7 +506,7 @@
     },
     {
       "id": "postgresql",
-      "name": "Vietnam Hosting — PostgreSQL 17",
+      "name": "Vietnam Hosting — PostgreSQL 18",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -518,7 +518,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -544,7 +544,7 @@
     },
     {
       "id": "redis",
-      "name": "Vietnam Hosting — Redis 7.4",
+      "name": "Vietnam Hosting — Redis 8.6",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -556,7 +556,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -582,7 +582,7 @@
     },
     {
       "id": "timescaledb",
-      "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 17)",
+      "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 18)",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -601,7 +601,7 @@
     },
     {
       "id": "typesense",
-      "name": "Vietnam Hosting — Typesense 28.0",
+      "name": "Vietnam Hosting — Typesense 30.2",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -620,7 +620,7 @@
     },
     {
       "id": "valkey",
-      "name": "Vietnam Hosting — Valkey 8.1 (BSD Open-Source)",
+      "name": "Vietnam Hosting — Valkey 9.2 (BSD Open-Source)",
       "category": "databases",
       "amd64": true,
       "arm64": true,
@@ -708,7 +708,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -765,7 +765,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -898,7 +898,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -955,7 +955,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -1544,7 +1544,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -1582,7 +1582,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -1620,7 +1620,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -1639,7 +1639,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -1943,7 +1943,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -2418,7 +2418,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -2684,7 +2684,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""
@@ -2703,7 +2703,7 @@
       "requires_gpu": false,
       "eula_required": false,
       "steam_app_id": null,
-      "image_source": "requires_ghcr_build",
+      "image_source": "hybrid_official_and_ghcr",
       "status": "Stable",
       "verification_status": "UNVERIFIED",
       "notes": ""

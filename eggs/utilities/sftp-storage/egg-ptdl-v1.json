@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — SFTP Storage Vault",
   "author": "eggs@vietnam-hosting.net",
   "description": "Dedicated persistent SFTP storage box powered natively by Pterodactyl Wings SFTP daemon (no root SSH daemon required). Reports disk usage and integrity status in Console.",

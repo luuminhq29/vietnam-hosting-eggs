@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/services/caddy/Dockerfile",
   "docker_images": {
-    "Caddy 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.9"
+    "Caddy 2.11 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.11"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:caddy_2.9"
+    "ghcr.io/luuminhq29/yolks:caddy_2.11"
   ],
   "custom_ghcr_targets": {
-    "Caddy 2.9": "ghcr.io/luuminhq29/yolks:caddy_2.9"
+    "Caddy 2.11": "ghcr.io/luuminhq29/yolks:caddy_2.11"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

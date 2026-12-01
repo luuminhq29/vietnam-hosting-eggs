@@ -1,12 +1,12 @@
 {
   "id": "meilisearch",
-  "name": "Vietnam Hosting — Meilisearch 1.13",
-  "description": "Fast typo-tolerant Meilisearch 1.13 search engine running in production mode with mandatory master key.",
+  "name": "Vietnam Hosting — Meilisearch 1.59",
+  "description": "Fast typo-tolerant Meilisearch 1.59 search engine running in production mode with mandatory master key.",
   "category": "databases",
   "icon": "meilisearch",
   "version": "1.0.0",
   "supported_versions": [
-    "1.13"
+    "1.59"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Meilisearch 1.13 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.13"
+    "Meilisearch 1.59 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:meilisearch_1.59"
   },
   "custom_docker_images": {
-    "Meilisearch 1.13": "ghcr.io/luuminhq29/yolks:meilisearch_1.13"
+    "Meilisearch 1.59": "ghcr.io/luuminhq29/yolks:meilisearch_1.59"
   },
   "dockerfile_path": "docker/services/meilisearch/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://www.meilisearch.com",
   "eula_required": false,

@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Open WebUI (CPU)
+# Vietnam Hosting Universal Docker Image — Open WebUI 0.13 (CPU)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM ghcr.io/open-webui/open-webui:v0.5.20
+FROM ghcr.io/open-webui/open-webui:v0.13.5
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Open WebUI (CPU)" \
+      org.opencontainers.image.title="Vietnam Hosting — Open WebUI 0.13 (CPU)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

@@ -432,6 +432,7 @@ def cmd_package(args: argparse.Namespace) -> int:
         "CONTRIBUTING.md",
         "CHANGELOG.md",
         "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
         "README.md",
         "BUILD_STATUS.md",
     ]

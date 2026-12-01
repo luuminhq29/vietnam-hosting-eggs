@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Grafana OSS 11.5 visualization dashboard running unprivileged with persistent data and plugins inside /home/container.
+Grafana OSS 13.0 visualization dashboard running unprivileged with persistent data and plugins inside /home/container.
 
-- **Phiên bản hỗ trợ:** 11.5
+- **Phiên bản hỗ trợ:** 13.0
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Grafana OSS 11.5 visualization dashboard running unprivileged with persistent da
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Grafana 11.5 OSS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:grafana_11.5` |
+| Grafana 13.0 OSS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:grafana_13.0` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/grafana/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

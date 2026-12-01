@@ -7,6 +7,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — Alpine Linux 3.23 (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata dropbear htop jq openssh-client openssl rsync tmux
 

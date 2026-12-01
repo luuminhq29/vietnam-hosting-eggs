@@ -1,4 +1,4 @@
-# Vietnam Hosting — PostgreSQL 17
+# Vietnam Hosting — PostgreSQL 18
 
 > **Nhà cung cấp:** Vietnam Hosting ([https://vietnam-hosting.net](https://vietnam-hosting.net))  
 > **Mã Egg:** `postgresql` | **Danh mục:** `databases` | **Phiên bản:** `1.0.0`  
@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Unprivileged PostgreSQL 17 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.
+Unprivileged PostgreSQL 18 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.
 
-- **Phiên bản hỗ trợ:** 17
+- **Phiên bản hỗ trợ:** 18, 17
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://www.postgresql.org (Giấy phép: `PostgreSQL`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Unprivileged PostgreSQL 17 server with scram-sha-256 auth, PG_VERSION upgrade gu
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| PostgreSQL 17 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:postgresql_17` |
+| PostgreSQL 18 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:postgresql_18` |
+| PostgreSQL 17 (Official Yolk) | `ghcr.io/pterodactyl/yolks:postgres_17` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/postgresql/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

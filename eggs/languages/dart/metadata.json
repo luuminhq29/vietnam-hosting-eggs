@@ -1,12 +1,12 @@
 {
   "id": "dart",
   "name": "Vietnam Hosting — Dart Hosting",
-  "description": "Dart 3.7 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.",
+  "description": "Dart 3.14 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.",
   "category": "languages",
   "icon": "dart",
   "version": "1.0.0",
   "supported_versions": [
-    "3.7"
+    "3.14"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,13 +17,14 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Dart 3.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.7"
+    "Dart Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:dart_stable",
+    "Dart 3.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.14"
   },
   "custom_docker_images": {
-    "Dart 3.7": "ghcr.io/luuminhq29/yolks:dart_3.7"
+    "Dart 3.14": "ghcr.io/luuminhq29/yolks:dart_3.14"
   },
   "dockerfile_path": "docker/languages/dart/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": true,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -46,7 +47,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "BSD-3-Clause",
   "upstream_url": "https://dart.dev",
   "eula_required": false,

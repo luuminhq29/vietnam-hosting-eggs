@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Dart 3.7
+# Vietnam Hosting Universal Docker Image — Dart 3.14
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM dart:3.7-sdk
+FROM dart:3.14-sdk
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Dart 3.7" \
+      org.opencontainers.image.title="Vietnam Hosting — Dart 3.14" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

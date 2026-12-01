@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-High-speed rootless Nginx static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.
+High-speed rootless Nginx 1.30 static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.
 
-- **Phiên bản hỗ trợ:** Nginx 1.28
+- **Phiên bản hỗ trợ:** Nginx 1.30
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ High-speed rootless Nginx static website hosting with SPA fallback option, gzip,
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Nginx 1.28 Rootless (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:nginx_1.28` |
+| Nginx 1.30 Rootless (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:nginx_1.30` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/nginx/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

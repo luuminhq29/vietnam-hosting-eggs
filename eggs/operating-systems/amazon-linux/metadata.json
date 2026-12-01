@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT-0 / GPL",
   "upstream_url": "https://aws.amazon.com/linux/amazon-linux-2023/",
   "eula_required": false,

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Customizable rootless Nginx 1.28 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.
+Customizable rootless Nginx 1.30 HTTP server and application reverse proxy bound to 0.0.0.0:{{SERVER_PORT}}.
 
-- **Phiên bản hỗ trợ:** 1.28
+- **Phiên bản hỗ trợ:** 1.30
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Customizable rootless Nginx 1.28 HTTP server and application reverse proxy bound
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Nginx 1.28 Rootless (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:nginx_1.28` |
+| Nginx 1.30 Rootless (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:nginx_1.30` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/services/nginx/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

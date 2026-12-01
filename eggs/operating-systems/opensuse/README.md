@@ -9,7 +9,7 @@
 
 Unprivileged openSUSE Leap NAT Linux container compatible with Pterodactyl Console, Wings SFTP, user-space SSH (pubkey-only), persistent storage, and container-safe task scheduling. Not a KVM VPS (no root/systemd/privileged mode).
 
-- **Phiên bản hỗ trợ:** 15.6
+- **Phiên bản hỗ trợ:** 16.1
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Unprivileged openSUSE Leap NAT Linux container compatible with Pterodactyl Conso
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| openSUSE Leap (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:opensuse_15.6` |
+| openSUSE Leap (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:opensuse_16.1` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/linux/opensuse/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

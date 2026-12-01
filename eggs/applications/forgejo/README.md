@@ -9,7 +9,7 @@
 
 Community-governed GPL Forgejo self-hosted Git forge downloaded from official codeberg.org/forgejo/forgejo releases.
 
-- **Phiên bản hỗ trợ:** 10.0 LTS
+- **Phiên bản hỗ trợ:** 15.0 LTS / 17.x
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Official Pterodactyl/Community Yolks (đã xác minh nguồn công khai)
@@ -38,7 +38,7 @@ Community-governed GPL Forgejo self-hosted Git forge downloaded from official co
 
 | Biến (`env_variable`) | Tên hiển thị | Mặc định | Chỉnh sửa | Quy tắc (`rules`) | Mô tả |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| `FORGEJO_VERSION` | Forgejo Version | `10.0.1` | Có | `required|string|max:32` | Official Forgejo LTS release version. |
+| `FORGEJO_VERSION` | Forgejo Version | `15.0.12` | Có | `required|string|max:32` | Official Forgejo LTS release version. |
 
 ## 5. Lệnh khởi động & Dừng an toàn
 

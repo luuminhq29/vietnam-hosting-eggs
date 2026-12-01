@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/services/timescaledb/Dockerfile",
   "docker_images": {
-    "TimescaleDB PG17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+    "TimescaleDB PG18 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+    "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
   ],
   "custom_ghcr_targets": {
-    "TimescaleDB PG17": "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+    "TimescaleDB PG18": "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

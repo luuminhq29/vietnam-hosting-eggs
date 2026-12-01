@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Ruby 3.4
+# Vietnam Hosting Universal Docker Image — Ruby 4.0
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM ruby:3.4-slim-bookworm
+FROM ruby:4.0-slim-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Ruby 3.4" \
+      org.opencontainers.image.title="Vietnam Hosting — Ruby 4.0" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

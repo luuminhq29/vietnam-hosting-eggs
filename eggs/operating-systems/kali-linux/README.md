@@ -9,7 +9,7 @@
 
 Unprivileged Kali Linux Minimal NAT Linux container compatible with Pterodactyl Console, Wings SFTP, user-space SSH (pubkey-only), persistent storage, and container-safe task scheduling. Not a KVM VPS (no root/systemd/privileged mode). Minimal authorized security-testing container only. Raw packet capture / kernel modules are blocked by standard Wings isolation.
 
-- **Phiên bản hỗ trợ:** 2026.3 Minimal
+- **Phiên bản hỗ trợ:** Rolling (Pinned Digest 2026-11)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)

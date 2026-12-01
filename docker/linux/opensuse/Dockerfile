@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — openSUSE Leap 15.6 (NAT Container)
+# Vietnam Hosting Universal Docker Image — openSUSE Leap 16.1 (NAT Container)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM opensuse/leap:15.6
+FROM opensuse/leap:16.1
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — openSUSE Leap 15.6 (NAT Container)" \
+      org.opencontainers.image.title="Vietnam Hosting — openSUSE Leap 16.1 (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN zypper --non-interactive refresh \
     && zypper --non-interactive install --no-recommends bash ca-certificates curl wget git procps iproute2 bind-utils unzip zip tar nano vim shadow jq openssh openssl rsync tmux \
@@ -19,7 +21,7 @@ COPY core/environment.sh core/startup.sh core/entrypoint.sh core/healthcheck.sh 
 RUN chmod 755 /opt/vnh/*.sh && echo '/opt/vnh/vps-shell.sh' >> /etc/shells
 
 ENV USER=container HOME=/home/container VNH_CORE_DIR=/opt/vnh \
-    VNH_OS_LABEL="openSUSE Leap 15.6"
+    VNH_OS_LABEL="openSUSE Leap 16.1"
 
 USER container
 WORKDIR /home/container

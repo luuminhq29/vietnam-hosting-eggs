@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Deno 2 Runtime
+# Vietnam Hosting Universal Docker Image — Deno 2.9 Runtime
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM denoland/deno:debian-2.2.0
+FROM denoland/deno:debian-2.9.8
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Deno 2 Runtime" \
+      org.opencontainers.image.title="Vietnam Hosting — Deno 2.9 Runtime" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

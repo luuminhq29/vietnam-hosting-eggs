@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Forgejo Git Forge",
   "author": "eggs@vietnam-hosting.net",
   "description": "Community-governed GPL Forgejo self-hosted Git forge downloaded from official codeberg.org/forgejo/forgejo releases.",
@@ -31,7 +31,7 @@
       "name": "Forgejo Version",
       "description": "Official Forgejo LTS release version.",
       "env_variable": "FORGEJO_VERSION",
-      "default_value": "10.0.1",
+      "default_value": "15.0.12",
       "user_viewable": true,
       "user_editable": true,
       "rules": "required|string|max:32"

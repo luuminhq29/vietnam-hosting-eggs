@@ -4,7 +4,7 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Python Hosting",
   "author": "eggs@vietnam-hosting.net",
   "description": "Production Python runtime (3.10–3.14) with Virtual Environment, pip, pipx, Poetry, uv, automatic requirements.txt & pyproject.toml detection, Git deployment, and support for discord.py, Flask, Django, and FastAPI.",

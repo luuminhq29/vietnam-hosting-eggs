@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — Rust Nightly
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM rustlang/rust:nightly-bookworm-slim
+FROM rustlang/rust:nightly-trixie-slim
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Rust Nightly" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

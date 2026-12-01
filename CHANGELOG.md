@@ -1,5 +1,18 @@
 # Lịch sử Thay đổi (Changelog) — Vietnam Hosting Universal Eggs
 
+## [1.2.0] — 2026-12-01
+
+### Kiểm định Live toàn bộ 90 Base Images, Sửa lỗi Build Dockerfile & Vệ sinh Repo
+
+- **Xác minh live 100% 90 base image trên Docker Hub / GHCR / MCR:**
+  - Sửa 5 base image trả HTTP 404: `.NET 11` (`mcr.microsoft.com/dotnet/sdk:11.0-resolute`), `Haskell 9.14` (`haskell:9.14`), `Arch Linux` (`archlinux:base-20261129.0.632636`), `Kali Linux Minimal` (pin bất biến theo OCI digest `@sha256:84f3e2...`), và `SearXNG` (build sạch trên `python:3.13-slim-trixie` kèm commit `2026.11.30-ac80ddb03` + `granian==2.8.9`).
+  - Sửa 5 lỗi build tiềm ẩn trên CI: thêm `USER root` trước lệnh cài gói trong `generator/dockerfile_gen.py` (sửa `grafana` chạy `USER 472`), hỗ trợ `microdnf` cho `mysql:8.4-oraclelinux9`, đổi `timescaledb` sang family `alpine` khớp upstream, tự cài `corepack` cho `node:26-trixie-slim`, và chuyển `PowerShell 7.7` sang build đa kiến trúc thực (`amd64` + `arm64`) trên `debian:13-slim`.
+  - Nâng cấp toàn bộ runtime/service cũ từ 2025 lên bản ổn định cuối 2026 (`Rust 1.99`, `Go 1.26`, `Bun 1.4`, `Deno 2.9.8`, `Ruby 4.0`, `Perl 5.44`, `Kotlin 2.4.21`, `Scala 3.10`, `Dart 3.14`, `Elixir 1.19 / OTP 28`, `Erlang 28`, `Swift 6.4`, `Zig 0.17.1`, `Julia 1.12`, `R 4.6.2`, `openSUSE Leap 16.1`, `Nginx 1.30`, `Caddy 2.11`, `MariaDB 11.8 LTS`, `PostgreSQL 18`, `TimescaleDB 2.31`, `Redis 8.6`, `Valkey 9.2`, `CouchDB 3.5`, `ClickHouse 26.3 LTS`, `InfluxDB 2.10`, `Qdrant 1.20.2`, `Meilisearch 1.59`, `Typesense 30.2`, `Vaultwarden 1.37.5`, `RabbitMQ 4.3`, `Mosquitto 2.0.23`, `Grafana 13.0.2`, `Ollama 0.40.19`, `Open WebUI 0.13.5`, `PocketMine PHP 8.4`, `Gitea 28.4.0`, `Forgejo 15.0.12`).
+- **Mở rộng Official Yolks chạy ngay:** Bổ sung `ghcr.io/pterodactyl/yolks` đã xác minh (`go_1.26`, `go_1.25`, `dotnet_10`, `bun_latest`, `rust_latest`, `dart_stable`, `elixir_latest`, `mariadb_11.8`, `postgres_17`, `mongodb_8`, `redis_7`) vào các Egg tương ứng.
+- **CI/CD & Repo Hygiene:**
+  - Tách `THIRD_PARTY_NOTICES.md` khỏi `LICENSE` để GitHub nhận chuẩn giấy phép `MIT` và ghi nhận đầy đủ nguồn upstream Pterodactyl/ParkerVCP.
+  - Sửa `check-updates.yml` (xuất Step Summary + upload artifact + không fail đỏ khi repo tắt quyền Actions tạo PR), bổ sung `image_group` + cache scope tách biệt trong `build-images.yml`, sửa dòng cũ trong `Makefile` và thêm `chat-auto-sender/` vào `.gitignore`.
+
 ## [1.1.0] — 2026-11-24
 
 ### Hỗ trợ đồng thời cả `PTDL_v1` và `PTDL_v2`

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Kotlin 2.1 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.
+Kotlin 2.4 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.
 
-- **Phiên bản hỗ trợ:** 2.1 (JDK 21)
+- **Phiên bản hỗ trợ:** 2.4 (JDK 21)
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Kotlin 2.1 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Kotlin 2.1 + JDK 21 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:kotlin_2.1` |
+| Kotlin 2.4 + JDK 21 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:kotlin_2.4` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/kotlin/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

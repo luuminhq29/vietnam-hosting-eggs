@@ -264,13 +264,13 @@ def get_specs() -> list[EggSpec]:
             extra_note="Official Docker Hub archlinux:base image supports AMD64 only (ARM64 is not officially published by Arch Linux).",
         ),
         _make_linux_egg(
-            "kali-linux", "Kali Linux Minimal", ["2026.3 Minimal"], "kali_minimal",
+            "kali-linux", "Kali Linux Minimal", ["Rolling (Pinned Digest 2026-11)"], "kali_minimal",
             "docker/linux/kali-linux/Dockerfile", ["amd64", "arm64"],
             "https://www.kali.org", "GPL / Mixed",
             extra_note="Minimal authorized security-testing container only. Raw packet capture / kernel modules are blocked by standard Wings isolation.",
         ),
         _make_linux_egg(
-            "opensuse", "openSUSE Leap", ["15.6"], "opensuse_15.6",
+            "opensuse", "openSUSE Leap", ["16.1"], "opensuse_16.1",
             "docker/linux/opensuse/Dockerfile", ["amd64", "arm64"],
             "https://www.opensuse.org", "GPL / MIT",
         ),

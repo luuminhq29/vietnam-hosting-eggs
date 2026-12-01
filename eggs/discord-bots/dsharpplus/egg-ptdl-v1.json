@@ -4,13 +4,15 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — DSharpPlus Bot",
   "author": "eggs@vietnam-hosting.net",
   "description": "DSharpPlus C#/.NET Discord bot hosting with Release publish and secret-safe token injection.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:dotnet_10"
+    "ghcr.io/pterodactyl/yolks:dotnet_10",
+    "ghcr.io/luuminhq29/yolks:dotnet_10",
+    "ghcr.io/luuminhq29/yolks:dotnet_11"
   ],
   "startup": "if [[ -n \"${PROJECT_FILE}\" ]] && [[ -f \"${PROJECT_FILE}\" ]]; then dotnet publish \"${PROJECT_FILE}\" -c Release -o ./out --nologo; fi; if [[ -f \"./out/${BOT_DLL}\" ]]; then exec dotnet \"./out/${BOT_DLL}\"; else exec dotnet \"./${BOT_DLL}\"; fi",
   "config": {

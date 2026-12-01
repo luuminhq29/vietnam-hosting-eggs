@@ -20,3 +20,6 @@ Thumbs.db
 *.sarif
 *.spdx.json
 dist/eggs/
+
+# Unrelated local scratch utilities
+chat-auto-sender/

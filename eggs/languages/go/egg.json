@@ -4,15 +4,16 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Go Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Golang runtime with Go Modules (`go.mod`) auto-detection, static binary compilation, and web/API/bot support.",
+  "description": "Golang 1.25/1.26 runtime with Go Modules (`go.mod`) auto-detection, static binary compilation, and web/API/bot support.",
   "features": null,
   "docker_images": {
-    "Go 1.23 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.23",
-    "Go 1.25 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.25",
-    "Go 1.24 (Vietnam Hosting GHCR - Build Required)": "ghcr.io/luuminhq29/yolks:go_1.24"
+    "Go 1.26 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.26",
+    "Go 1.25 (Official Yolk)": "ghcr.io/pterodactyl/yolks:go_1.25",
+    "Go 1.26 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.26",
+    "Go 1.25 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:go_1.25"
   },
   "file_denylist": [],
   "startup": "if [[ -f go.mod ]] && [[ \"${AUTO_BUILD}\" == \"1\" ]]; then   go mod download && go build -trimpath -ldflags=\"-s -w\" -o \"./${BIN_NAME}\" \"${BUILD_PKG}\"; fi; exec \"./${BIN_NAME}\"",

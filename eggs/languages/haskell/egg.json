@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Haskell Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Haskell GHC 9.10 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
+  "description": "Haskell GHC 9.14 + Cabal runtime with bounded compile parallelism for compiled executables and services.",
   "features": null,
   "docker_images": {
-    "Haskell GHC 9.10 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.10"
+    "Haskell GHC 9.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:haskell_9.14"
   },
   "file_denylist": [],
   "startup": "if ls *.cabal >/dev/null 2>&1; then cabal update && cabal build -j\"${BUILD_JOBS}\" && exec cabal run; else ghc -O2 \"${MAIN_FILE}\" -o ./app && exec ./app; fi",

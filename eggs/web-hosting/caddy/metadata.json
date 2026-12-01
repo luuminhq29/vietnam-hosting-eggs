@@ -1,12 +1,12 @@
 {
   "id": "caddy",
   "name": "Vietnam Hosting — Caddy Web Server",
-  "description": "Modern Caddy 2.9 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.",
+  "description": "Modern Caddy 2.11 rootless web server & reverse proxy configured via Caddyfile bound to :{{SERVER_PORT}}.",
   "category": "web-hosting",
   "icon": "caddy",
   "version": "1.0.0",
   "supported_versions": [
-    "2.9"
+    "2.11"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 512,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Caddy 2.9 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.9"
+    "Caddy 2.11 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:caddy_2.11"
   },
   "custom_docker_images": {
-    "Caddy 2.9": "ghcr.io/luuminhq29/yolks:caddy_2.9"
+    "Caddy 2.11": "ghcr.io/luuminhq29/yolks:caddy_2.11"
   },
   "dockerfile_path": "docker/services/caddy/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "Apache-2.0",
   "upstream_url": "https://caddyserver.com",
   "eula_required": false,

@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Elixir 1.18 (OTP 27)
+# Vietnam Hosting Universal Docker Image — Elixir 1.19 (OTP 28)
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM elixir:1.18-otp-27-slim
+FROM elixir:1.19-otp-28-slim
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Elixir 1.18 (OTP 27)" \
+      org.opencontainers.image.title="Vietnam Hosting — Elixir 1.19 (OTP 28)" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Qdrant 1.13 Vector DB
+# Vietnam Hosting Universal Docker Image — Qdrant 1.20 Vector DB
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM qdrant/qdrant:v1.13.4
+FROM qdrant/qdrant:v1.20.2
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Qdrant 1.13 Vector DB" \
+      org.opencontainers.image.title="Vietnam Hosting — Qdrant 1.20 Vector DB" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

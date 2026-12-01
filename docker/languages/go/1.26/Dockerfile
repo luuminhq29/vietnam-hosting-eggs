@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Bun 1.2 Runtime
+# Vietnam Hosting Universal Docker Image — Go 1.26
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM oven/bun:1.2-debian
+FROM golang:1.26-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Bun 1.2 Runtime" \
+      org.opencontainers.image.title="Vietnam Hosting — Go 1.26" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
@@ -14,7 +16,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim openssl \
+        ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim build-essential \
     && rm -rf /var/lib/apt/lists/*
 
 RUN (id -u container >/dev/null 2>&1 || useradd -m -d /home/container -s /bin/bash container) \
@@ -25,7 +27,8 @@ COPY core/environment.sh core/startup.sh core/entrypoint.sh core/healthcheck.sh 
 RUN chmod 755 /opt/vnh/*.sh && echo '/opt/vnh/vps-shell.sh' >> /etc/shells
 
 ENV USER=container HOME=/home/container VNH_CORE_DIR=/opt/vnh \
-    BUN_INSTALL="/home/container/.bun"
+    GOPATH="/home/container/.go" \
+    GOCACHE="/home/container/.cache/go-build"
 
 USER container
 WORKDIR /home/container

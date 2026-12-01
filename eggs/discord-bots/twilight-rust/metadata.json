@@ -6,7 +6,7 @@
   "icon": "rust",
   "version": "1.0.0",
   "supported_versions": [
-    "Rust Stable 1.86"
+    "Rust Stable 1.99"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,13 +17,14 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+    "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+    "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
   },
   "custom_docker_images": {
-    "Rust Stable 1.86": "ghcr.io/luuminhq29/yolks:rust_stable"
+    "Rust Stable 1.99": "ghcr.io/luuminhq29/yolks:rust_stable"
   },
   "dockerfile_path": "docker/languages/rust/stable/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": false,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -46,7 +47,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "ISC",
   "upstream_url": "https://twilight.rs",
   "eula_required": false,

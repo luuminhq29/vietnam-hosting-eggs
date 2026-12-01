@@ -41,7 +41,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "alpine",
@@ -83,7 +83,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "amazon-linux",
@@ -124,7 +124,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "arch-linux",
@@ -164,7 +164,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "debian-12",
@@ -206,7 +206,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "debian-13",
@@ -247,7 +247,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "fedora",
@@ -288,7 +288,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "kali-linux",
@@ -298,7 +298,7 @@
       "icon": "kali",
       "version": "1.0.0",
       "supported_versions": [
-        "2026.3 Minimal"
+        "Rolling (Pinned Digest 2026-11)"
       ],
       "supported_architectures": [
         "amd64",
@@ -329,7 +329,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "opensuse",
@@ -339,7 +339,7 @@
       "icon": "opensuse",
       "version": "1.0.0",
       "supported_versions": [
-        "15.6"
+        "16.1"
       ],
       "supported_architectures": [
         "amd64",
@@ -350,7 +350,7 @@
       "minimum_disk_mb": 1024,
       "resource_basis": "recommended_estimate",
       "docker_images": {
-        "openSUSE Leap (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:opensuse_15.6"
+        "openSUSE Leap (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:opensuse_16.1"
       },
       "image_source": "requires_ghcr_build",
       "supported_schemas": [
@@ -370,7 +370,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "oracle-linux",
@@ -411,7 +411,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "rocky-linux",
@@ -452,7 +452,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "ubuntu-20-04",
@@ -493,7 +493,7 @@
       ],
       "status": "Legacy",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "ubuntu-22-04",
@@ -534,7 +534,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "ubuntu-24-04",
@@ -575,7 +575,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "ubuntu-26-04",
@@ -616,7 +616,7 @@
       ],
       "status": "Stable",
       "verification_status": "UNVERIFIED",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     }
   ]
 }

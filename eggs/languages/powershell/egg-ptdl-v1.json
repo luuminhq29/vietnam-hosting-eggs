@@ -4,13 +4,13 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — PowerShell Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Cross-platform PowerShell 7.5 runtime for automation scripts, API integrations, and scheduled DevOps jobs.",
+  "description": "Cross-platform PowerShell 7.7 runtime (multi-arch AMD64 & ARM64) for automation scripts, API integrations, and scheduled DevOps jobs.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:powershell_7.5"
+    "ghcr.io/luuminhq29/yolks:powershell_7.7"
   ],
   "startup": "exec pwsh -NoLogo -NoProfile -File \"${MAIN_FILE}\"",
   "config": {

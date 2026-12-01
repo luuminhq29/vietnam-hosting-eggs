@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Swift Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Server-side Swift 6.1 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.",
+  "description": "Server-side Swift 6.4 hosting (Vapor/Hummingbird ready) with Swift Package Manager and release builds.",
   "features": null,
   "docker_images": {
-    "Swift 6.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.1"
+    "Swift 6.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.4"
   },
   "file_denylist": [],
   "startup": "if [[ -f Package.swift ]] && [[ \"${AUTO_BUILD}\" == \"1\" ]]; then swift build -c release -j \"${BUILD_JOBS}\"; fi; if [[ -x \".build/release/${BIN_NAME}\" ]]; then exec \".build/release/${BIN_NAME}\"; else exec swift \"${MAIN_FILE}\"; fi",

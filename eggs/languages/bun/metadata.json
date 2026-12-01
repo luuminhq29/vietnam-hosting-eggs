@@ -1,12 +1,12 @@
 {
   "id": "bun",
   "name": "Vietnam Hosting — Bun Hosting",
-  "description": "High-performance Bun JavaScript & TypeScript runtime with built-in Bun package manager.",
+  "description": "High-performance Bun 1.4 JavaScript & TypeScript runtime with built-in Bun package manager.",
   "category": "languages",
   "icon": "bun",
   "version": "1.0.0",
   "supported_versions": [
-    "1.2"
+    "1.4"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,13 +17,14 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Bun 1.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.2"
+    "Bun Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:bun_latest",
+    "Bun 1.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.4"
   },
   "custom_docker_images": {
-    "Bun 1.2": "ghcr.io/luuminhq29/yolks:bun_1.2"
+    "Bun 1.4": "ghcr.io/luuminhq29/yolks:bun_1.4"
   },
-  "dockerfile_path": "docker/languages/bun/1.2/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "dockerfile_path": "docker/languages/bun/1.4/Dockerfile",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": true,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -46,7 +47,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://bun.sh",
   "eula_required": false,

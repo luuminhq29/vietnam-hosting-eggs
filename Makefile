@@ -5,7 +5,7 @@ PYTHON ?= python3
 help:
 	@echo "Vietnam Hosting — Universal Pterodactyl Egg System"
 	@echo "  make generate       Generate all 147 Eggs, Dockerfiles, catalog.json, compatibility.json"
-	@echo "  make generate-ghcr  Regenerate Egg JSONs targeting published ghcr.io/vietnam-hosting/yolks"
+	@echo "  make generate-ghcr  Regenerate Egg JSONs targeting published ghcr.io/luuminhq29/yolks"
 	@echo "  make validate       Run strict PTDL_v2 schema, script, and Dockerfile validation"
 	@echo "  make test           Run automated unittest suite & generate test report"
 	@echo "  make doctor         Inspect local tooling and repository health"

@@ -4,16 +4,18 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
-  "dockerfile_path": "docker/languages/bun/1.2/Dockerfile",
+  "image_source": "hybrid_official_and_ghcr",
+  "dockerfile_path": "docker/languages/bun/1.4/Dockerfile",
   "docker_images": {
-    "Bun 1.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.2"
+    "Bun Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:bun_latest",
+    "Bun 1.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:bun_1.4"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:bun_1.2"
+    "ghcr.io/pterodactyl/yolks:bun_latest",
+    "ghcr.io/luuminhq29/yolks:bun_1.4"
   ],
   "custom_ghcr_targets": {
-    "Bun 1.2": "ghcr.io/luuminhq29/yolks:bun_1.2"
+    "Bun 1.4": "ghcr.io/luuminhq29/yolks:bun_1.4"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

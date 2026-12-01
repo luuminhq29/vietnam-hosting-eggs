@@ -64,19 +64,22 @@ def get_specs() -> list[EggSpec]:
         # 2. MariaDB
         EggSpec(
             id="mariadb",
-            name="Vietnam Hosting — MariaDB 11.4 LTS",
+            name="Vietnam Hosting — MariaDB 11.8 LTS",
             category="databases",
-            description="Unprivileged MariaDB 11.4 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
+            description="Unprivileged MariaDB 11.8 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
             icon="mariadb",
-            supported_versions=["11.4 LTS"],
+            supported_versions=["11.8 LTS"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
-            image_source="requires_ghcr_build",
+            image_source="hybrid_official_and_ghcr",
             dockerfile_path="docker/services/mariadb/Dockerfile",
-            docker_images={"MariaDB 11.4 LTS (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:mariadb_11.4"},
-            custom_docker_images={"MariaDB 11.4 LTS": f"{GHCR_NAMESPACE}:mariadb_11.4"},
+            docker_images={
+                "MariaDB 11.8 LTS (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:mariadb_11.8",
+                "MariaDB 11.8 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:mariadb_11.8",
+            },
+            custom_docker_images={"MariaDB 11.8 LTS": f"{GHCR_NAMESPACE}:mariadb_11.8"},
             startup=(
                 'mkdir -p /home/container/data /home/container/run /home/container/logs; '
                 'if [[ ! -d /home/container/data/mysql ]]; then '
@@ -108,19 +111,22 @@ def get_specs() -> list[EggSpec]:
         # 3. PostgreSQL
         EggSpec(
             id="postgresql",
-            name="Vietnam Hosting — PostgreSQL 17",
+            name="Vietnam Hosting — PostgreSQL 18",
             category="databases",
-            description="Unprivileged PostgreSQL 17 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.",
+            description="Unprivileged PostgreSQL 18 server with scram-sha-256 auth, PG_VERSION upgrade guard, and clean SIGINT/SIGTERM fast shutdown.",
             icon="postgresql",
-            supported_versions=["17"],
+            supported_versions=["18", "17"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
-            image_source="requires_ghcr_build",
+            image_source="hybrid_official_and_ghcr",
             dockerfile_path="docker/services/postgresql/Dockerfile",
-            docker_images={"PostgreSQL 17 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:postgresql_17"},
-            custom_docker_images={"PostgreSQL 17": f"{GHCR_NAMESPACE}:postgresql_17"},
+            docker_images={
+                "PostgreSQL 18 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:postgresql_18",
+                "PostgreSQL 17 (Official Yolk)": "ghcr.io/pterodactyl/yolks:postgres_17",
+            },
+            custom_docker_images={"PostgreSQL 18": f"{GHCR_NAMESPACE}:postgresql_18"},
             startup=(
                 'export PGDATA=/home/container/pgdata; mkdir -p /home/container/run /home/container/backups; '
                 'if [[ -f "${PGDATA}/PG_VERSION" ]]; then '
@@ -161,9 +167,12 @@ def get_specs() -> list[EggSpec]:
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
-            image_source="requires_ghcr_build",
+            image_source="hybrid_official_and_ghcr",
             dockerfile_path="docker/services/mongodb/Dockerfile",
-            docker_images={"MongoDB 8.0 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:mongodb_8"},
+            docker_images={
+                "MongoDB 8.0 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:mongodb_8",
+                "MongoDB 8.0 (Official Yolk)": "ghcr.io/pterodactyl/yolks:mongodb_8",
+            },
             custom_docker_images={"MongoDB 8.0": f"{GHCR_NAMESPACE}:mongodb_8"},
             startup='mkdir -p /home/container/data /home/container/logs; exec mongod --dbpath /home/container/data --port {{SERVER_PORT}} --bind_ip "${BIND_ADDRESS}" --wiredTigerCacheSizeGB "${WT_CACHE_GB}"',
             stop="^C",
@@ -182,19 +191,22 @@ def get_specs() -> list[EggSpec]:
         # 5. Redis
         EggSpec(
             id="redis",
-            name="Vietnam Hosting — Redis 7.4",
+            name="Vietnam Hosting — Redis 8.6",
             category="databases",
-            description="Unprivileged Redis 7.4 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
+            description="Unprivileged Redis 8.6 in-memory store with mandatory strong authentication, RDB/AOF persistence, and maxmemory cap.",
             icon="redis",
-            supported_versions=["7.4"],
+            supported_versions=["8.6", "7.x"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=128,
             recommended_ram_mb=512,
             minimum_disk_mb=1024,
-            image_source="requires_ghcr_build",
+            image_source="hybrid_official_and_ghcr",
             dockerfile_path="docker/services/redis/Dockerfile",
-            docker_images={"Redis 7.4 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:redis_7.4"},
-            custom_docker_images={"Redis 7.4": f"{GHCR_NAMESPACE}:redis_7.4"},
+            docker_images={
+                "Redis 8.6 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:redis_8.6",
+                "Redis 7 (Official Yolk)": "ghcr.io/pterodactyl/yolks:redis_7",
+            },
+            custom_docker_images={"Redis 8.6": f"{GHCR_NAMESPACE}:redis_8.6"},
             startup=(
                 'mkdir -p /home/container/data; '
                 'if [[ ! -f /home/container/data/.auth_secret ]]; then '
@@ -223,19 +235,19 @@ def get_specs() -> list[EggSpec]:
         # 6. Valkey
         EggSpec(
             id="valkey",
-            name="Vietnam Hosting — Valkey 8.1 (BSD Open-Source)",
+            name="Vietnam Hosting — Valkey 9.2 (BSD Open-Source)",
             category="databases",
-            description="Linux Foundation Valkey 8.1 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
+            description="Linux Foundation Valkey 9.2 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
             icon="valkey",
-            supported_versions=["8.1"],
+            supported_versions=["9.2"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=128,
             recommended_ram_mb=512,
             minimum_disk_mb=1024,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/valkey/Dockerfile",
-            docker_images={"Valkey 8.1 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:valkey_8.1"},
-            custom_docker_images={"Valkey 8.1": f"{GHCR_NAMESPACE}:valkey_8.1"},
+            docker_images={"Valkey 9.2 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:valkey_9.2"},
+            custom_docker_images={"Valkey 9.2": f"{GHCR_NAMESPACE}:valkey_9.2"},
             startup=(
                 'mkdir -p /home/container/data; '
                 'if [[ ! -f /home/container/data/.auth_secret ]]; then '
@@ -304,19 +316,19 @@ def get_specs() -> list[EggSpec]:
         # 8. CouchDB
         EggSpec(
             id="couchdb",
-            name="Vietnam Hosting — Apache CouchDB 3.4",
+            name="Vietnam Hosting — Apache CouchDB 3.5",
             category="databases",
-            description="Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
+            description="Apache CouchDB 3.5 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
             icon="couchdb",
-            supported_versions=["3.4"],
+            supported_versions=["3.5"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/couchdb/Dockerfile",
-            docker_images={"CouchDB 3.4 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:couchdb_3.4"},
-            custom_docker_images={"CouchDB 3.4": f"{GHCR_NAMESPACE}:couchdb_3.4"},
+            docker_images={"CouchDB 3.5 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:couchdb_3.5"},
+            custom_docker_images={"CouchDB 3.5": f"{GHCR_NAMESPACE}:couchdb_3.5"},
             startup=(
                 'mkdir -p /home/container/data /home/container/etc; '
                 'if [[ ! -f /home/container/etc/local.ini ]]; then '
@@ -344,19 +356,19 @@ def get_specs() -> list[EggSpec]:
         # 9. ClickHouse
         EggSpec(
             id="clickhouse",
-            name="Vietnam Hosting — ClickHouse 25 LTS",
+            name="Vietnam Hosting — ClickHouse 26 LTS",
             category="databases",
-            description="Columnar OLAP ClickHouse 25 LTS analytics server with container-scoped data directory and memory limits.",
+            description="Columnar OLAP ClickHouse 26.3 LTS analytics server with container-scoped data directory and memory limits.",
             icon="clickhouse",
-            supported_versions=["25.3 LTS"],
+            supported_versions=["26.3 LTS"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=1024,
             recommended_ram_mb=2048,
             minimum_disk_mb=4096,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/clickhouse/Dockerfile",
-            docker_images={"ClickHouse 25.3 LTS (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:clickhouse_25"},
-            custom_docker_images={"ClickHouse 25.3 LTS": f"{GHCR_NAMESPACE}:clickhouse_25"},
+            docker_images={"ClickHouse 26.3 LTS (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:clickhouse_26"},
+            custom_docker_images={"ClickHouse 26.3 LTS": f"{GHCR_NAMESPACE}:clickhouse_26"},
             startup='mkdir -p /home/container/data /home/container/tmp /home/container/logs; sed "s|__PORT__|{{SERVER_PORT}}|g; s|__BIND__|${BIND_ADDRESS}|g" /home/container/config.xml.tpl > /home/container/config.xml; exec clickhouse-server --config-file=/home/container/config.xml',
             stop="^C",
             startup_done="Ready for connections",
@@ -409,19 +421,19 @@ fi
         # 10. InfluxDB
         EggSpec(
             id="influxdb",
-            name="Vietnam Hosting — InfluxDB 2.7",
+            name="Vietnam Hosting — InfluxDB 2.10",
             category="databases",
-            description="InfluxDB 2.7 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
+            description="InfluxDB 2.10 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
             icon="influxdb",
-            supported_versions=["2.7"],
+            supported_versions=["2.10"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/influxdb/Dockerfile",
-            docker_images={"InfluxDB 2.7 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:influxdb_2.7"},
-            custom_docker_images={"InfluxDB 2.7": f"{GHCR_NAMESPACE}:influxdb_2.7"},
+            docker_images={"InfluxDB 2.10 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:influxdb_2.10"},
+            custom_docker_images={"InfluxDB 2.10": f"{GHCR_NAMESPACE}:influxdb_2.10"},
             startup='mkdir -p /home/container/data/engine; exec influxd --bolt-path=/home/container/data/influxd.bolt --engine-path=/home/container/data/engine --http-bind-address="${BIND_ADDRESS}:{{SERVER_PORT}}"',
             stop="^C",
             startup_done="Listening|service=http",
@@ -438,19 +450,19 @@ fi
         # 11. TimescaleDB
         EggSpec(
             id="timescaledb",
-            name="Vietnam Hosting — TimescaleDB (PostgreSQL 17)",
+            name="Vietnam Hosting — TimescaleDB (PostgreSQL 18)",
             category="databases",
-            description="PostgreSQL 17 with TimescaleDB hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
+            description="PostgreSQL 18 with TimescaleDB 2.31 hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
             icon="timescaledb",
-            supported_versions=["2.18 (PostgreSQL 17)"],
+            supported_versions=["2.31 (PostgreSQL 18)"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/timescaledb/Dockerfile",
-            docker_images={"TimescaleDB PG17 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:timescaledb_pg17"},
-            custom_docker_images={"TimescaleDB PG17": f"{GHCR_NAMESPACE}:timescaledb_pg17"},
+            docker_images={"TimescaleDB PG18 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:timescaledb_pg18"},
+            custom_docker_images={"TimescaleDB PG18": f"{GHCR_NAMESPACE}:timescaledb_pg18"},
             startup=(
                 'export PGDATA=/home/container/pgdata; mkdir -p /home/container/run; '
                 'if [[ ! -f "${PGDATA}/PG_VERSION" ]]; then '
@@ -482,17 +494,17 @@ fi
             id="qdrant",
             name="Vietnam Hosting — Qdrant Vector Database",
             category="databases",
-            description="High-performance Qdrant 1.13 vector similarity search engine with API key authentication and snapshot storage.",
+            description="High-performance Qdrant 1.20 vector similarity search engine with API key authentication and snapshot storage.",
             icon="qdrant",
-            supported_versions=["1.13"],
+            supported_versions=["1.20"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/qdrant/Dockerfile",
-            docker_images={"Qdrant 1.13 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:qdrant_1.13"},
-            custom_docker_images={"Qdrant 1.13": f"{GHCR_NAMESPACE}:qdrant_1.13"},
+            docker_images={"Qdrant 1.20 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:qdrant_1.20"},
+            custom_docker_images={"Qdrant 1.20": f"{GHCR_NAMESPACE}:qdrant_1.20"},
             startup=(
                 'mkdir -p /home/container/storage /home/container/snapshots; '
                 'if [[ ! -f /home/container/.api_key ]]; then '
@@ -519,19 +531,19 @@ fi
         # 13. Meilisearch
         EggSpec(
             id="meilisearch",
-            name="Vietnam Hosting — Meilisearch 1.13",
+            name="Vietnam Hosting — Meilisearch 1.59",
             category="databases",
-            description="Fast typo-tolerant Meilisearch 1.13 search engine running in production mode with mandatory master key.",
+            description="Fast typo-tolerant Meilisearch 1.59 search engine running in production mode with mandatory master key.",
             icon="meilisearch",
-            supported_versions=["1.13"],
+            supported_versions=["1.59"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/meilisearch/Dockerfile",
-            docker_images={"Meilisearch 1.13 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:meilisearch_1.13"},
-            custom_docker_images={"Meilisearch 1.13": f"{GHCR_NAMESPACE}:meilisearch_1.13"},
+            docker_images={"Meilisearch 1.59 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:meilisearch_1.59"},
+            custom_docker_images={"Meilisearch 1.59": f"{GHCR_NAMESPACE}:meilisearch_1.59"},
             startup=(
                 'mkdir -p /home/container/data.ms /home/container/dumps /home/container/snapshots; '
                 'if [[ ! -f /home/container/.master_key ]]; then '
@@ -557,19 +569,19 @@ fi
         # 14. Typesense
         EggSpec(
             id="typesense",
-            name="Vietnam Hosting — Typesense 28.0",
+            name="Vietnam Hosting — Typesense 30.2",
             category="databases",
-            description="Open-source in-memory search engine Typesense 28.0 with mandatory API key and persistent data directory.",
+            description="Open-source in-memory search engine Typesense 30.2 with mandatory API key and persistent data directory.",
             icon="typesense",
-            supported_versions=["28.0"],
+            supported_versions=["30.2"],
             supported_architectures=["amd64", "arm64"],
             minimum_ram_mb=512,
             recommended_ram_mb=1024,
             minimum_disk_mb=2048,
             image_source="requires_ghcr_build",
             dockerfile_path="docker/services/typesense/Dockerfile",
-            docker_images={"Typesense 28.0 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:typesense_28"},
-            custom_docker_images={"Typesense 28.0": f"{GHCR_NAMESPACE}:typesense_28"},
+            docker_images={"Typesense 30.2 (Vietnam Hosting GHCR)": f"{GHCR_NAMESPACE}:typesense_30"},
+            custom_docker_images={"Typesense 30.2": f"{GHCR_NAMESPACE}:typesense_30"},
             startup=(
                 'mkdir -p /home/container/data; '
                 'if [[ ! -f /home/container/.api_key ]]; then '

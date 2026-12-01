@@ -8,6 +8,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — .NET 10.0 LTS SDK" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
     LC_ALL=C.UTF-8

@@ -1,12 +1,12 @@
 {
   "id": "mariadb",
-  "name": "Vietnam Hosting — MariaDB 11.4 LTS",
-  "description": "Unprivileged MariaDB 11.4 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
+  "name": "Vietnam Hosting — MariaDB 11.8 LTS",
+  "description": "Unprivileged MariaDB 11.8 LTS container with idempotent initialization, least-privilege app grants, and graceful shutdown.",
   "category": "databases",
   "icon": "mariadb",
   "version": "1.0.0",
   "supported_versions": [
-    "11.4 LTS"
+    "11.8 LTS"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,13 +17,14 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "MariaDB 11.4 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+    "MariaDB 11.8 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:mariadb_11.8",
+    "MariaDB 11.8 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:mariadb_11.8"
   },
   "custom_docker_images": {
-    "MariaDB 11.4 LTS": "ghcr.io/luuminhq29/yolks:mariadb_11.4"
+    "MariaDB 11.8 LTS": "ghcr.io/luuminhq29/yolks:mariadb_11.8"
   },
   "dockerfile_path": "docker/services/mariadb/Dockerfile",
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "requires_inbound_port": true,
   "privileged_requirements": {
     "requires_privileged": false,
@@ -46,7 +47,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "GPL-2.0",
   "upstream_url": "https://mariadb.org",
   "eula_required": false,

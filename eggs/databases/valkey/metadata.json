@@ -1,12 +1,12 @@
 {
   "id": "valkey",
-  "name": "Vietnam Hosting — Valkey 8.1 (BSD Open-Source)",
-  "description": "Linux Foundation Valkey 8.1 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
+  "name": "Vietnam Hosting — Valkey 9.2 (BSD Open-Source)",
+  "description": "Linux Foundation Valkey 9.2 Redis-compatible BSD-3-Clause in-memory store with strong auth and AOF persistence.",
   "category": "databases",
   "icon": "valkey",
   "version": "1.0.0",
   "supported_versions": [
-    "8.1"
+    "9.2"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 1024,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Valkey 8.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_8.1"
+    "Valkey 9.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_9.2"
   },
   "custom_docker_images": {
-    "Valkey 8.1": "ghcr.io/luuminhq29/yolks:valkey_8.1"
+    "Valkey 9.2": "ghcr.io/luuminhq29/yolks:valkey_9.2"
   },
   "dockerfile_path": "docker/services/valkey/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "BSD-3-Clause",
   "upstream_url": "https://valkey.io",
   "eula_required": false,

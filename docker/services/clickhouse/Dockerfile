@@ -1,11 +1,13 @@
-# Vietnam Hosting Universal Docker Image — ClickHouse 25 LTS
+# Vietnam Hosting Universal Docker Image — ClickHouse 26.3 LTS
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
-FROM clickhouse/clickhouse-server:25.3-alpine
+FROM clickhouse/clickhouse-server:26.3-alpine
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — ClickHouse 25 LTS" \
+      org.opencontainers.image.title="Vietnam Hosting — ClickHouse 26.3 LTS" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 RUN apk add --no-cache \
         bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata 

@@ -1,12 +1,12 @@
 {
   "id": "couchdb",
-  "name": "Vietnam Hosting — Apache CouchDB 3.4",
-  "description": "Apache CouchDB 3.4 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
+  "name": "Vietnam Hosting — Apache CouchDB 3.5",
+  "description": "Apache CouchDB 3.5 JSON document database with HTTP API, Fauxton UI, and mandatory admin credentials.",
   "category": "databases",
   "icon": "couchdb",
   "version": "1.0.0",
   "supported_versions": [
-    "3.4"
+    "3.5"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "CouchDB 3.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.4"
+    "CouchDB 3.5 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:couchdb_3.5"
   },
   "custom_docker_images": {
-    "CouchDB 3.4": "ghcr.io/luuminhq29/yolks:couchdb_3.4"
+    "CouchDB 3.5": "ghcr.io/luuminhq29/yolks:couchdb_3.5"
   },
   "dockerfile_path": "docker/services/couchdb/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "Apache-2.0",
   "upstream_url": "https://couchdb.apache.org",
   "eula_required": false,

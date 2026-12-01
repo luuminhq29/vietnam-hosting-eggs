@@ -6,7 +6,7 @@
   "icon": "pocketmine",
   "version": "1.0.0",
   "supported_versions": [
-    "5.x (PHP 8.3)"
+    "5.x (PHP 8.4)"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "PocketMine PHP 8.3 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:pocketmine_php8.3"
+    "PocketMine PHP 8.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:pocketmine_php8.4"
   },
   "custom_docker_images": {
-    "PocketMine PHP 8.3": "ghcr.io/luuminhq29/yolks:pocketmine_php8.3"
+    "PocketMine PHP 8.4": "ghcr.io/luuminhq29/yolks:pocketmine_php8.4"
   },
   "dockerfile_path": "docker/services/pocketmine/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "LGPL-3.0",
   "upstream_url": "https://pmmp.io",
   "eula_required": false,

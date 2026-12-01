@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Kotlin 2.1 + JDK 21
+# Vietnam Hosting Universal Docker Image — Kotlin 2.4 + JDK 21
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
 FROM eclipse-temurin:21-jdk-noble
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Kotlin 2.1 + JDK 21" \
+      org.opencontainers.image.title="Vietnam Hosting — Kotlin 2.4 + JDK 21" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
@@ -17,7 +19,7 @@ RUN apt-get update \
         ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim gradle \
     && rm -rf /var/lib/apt/lists/*
 
-RUN curl -fsSL https://github.com/JetBrains/kotlin/releases/download/v2.1.20/kotlin-compiler-2.1.20.zip -o /tmp/kotlin.zip && unzip -q /tmp/kotlin.zip -d /opt && rm -f /tmp/kotlin.zip && ln -sf /opt/kotlinc/bin/kotlinc /usr/local/bin/kotlinc && ln -sf /opt/kotlinc/bin/kotlin /usr/local/bin/kotlin
+RUN curl -fsSL https://github.com/JetBrains/kotlin/releases/download/v2.4.21/kotlin-compiler-2.4.21.zip -o /tmp/kotlin.zip && unzip -q /tmp/kotlin.zip -d /opt && rm -f /tmp/kotlin.zip && ln -sf /opt/kotlinc/bin/kotlinc /usr/local/bin/kotlinc && ln -sf /opt/kotlinc/bin/kotlin /usr/local/bin/kotlin
 
 RUN (id -u container >/dev/null 2>&1 || useradd -m -d /home/container -s /bin/bash container) \
     && mkdir -p /opt/vnh /home/container \

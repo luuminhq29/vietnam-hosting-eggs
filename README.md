@@ -15,10 +15,10 @@
 | Danh mục (`eggs/`) | Số lượng Egg | Kiến trúc hỗ trợ | Tiêu biểu |
 | :--- | :---: | :---: | :--- |
 | `languages` | **26** | AMD64 + ARM64 | Python 3.10–3.14, Node.js 20–26, Bun, Deno, Java 8–25, Rust, Go, C/C++, .NET 8–11, PHP 8.2–8.5, Ruby, Lua, LuaJIT, Perl, Kotlin, Scala, Dart, Elixir, Erlang, Haskell, Swift, Zig, Julia, R, Bash, PowerShell |
-| `operating-systems` | **15** | 14 Multi-arch, 1 AMD64-only (`arch-linux`) | Ubuntu 20.04–26.04, Debian 12–13, Alpine 3.23, Fedora 44, Rocky 9, AlmaLinux 9, Arch Linux, Kali Minimal, openSUSE 15.6, Amazon Linux 2023, Oracle Linux 9 |
+| `operating-systems` | **15** | 14 Multi-arch, 1 AMD64-only (`arch-linux`) | Ubuntu 20.04–26.04, Debian 12–13, Alpine 3.23, Fedora 44, Rocky 9, AlmaLinux 9, Arch Linux, Kali Minimal (digest-pinned), openSUSE 16.1, Amazon Linux 2023, Oracle Linux 9 |
 | `discord-bots` | **17** | AMD64 + ARM64 | Discord.py, Pycord, Nextcord, Discord.js, Eris, JDA, Discord.NET, DSharpPlus, Serenity, Twilight, DiscordGo, Telegram Python/Node, Generic Bot, Automation/Background/Scheduled Workers |
-| `web-hosting` | **22** | AMD64 + ARM64 | Static Web, Nginx, Apache, Caddy, PHP-FPM, WordPress, Laravel, Django, Flask, FastAPI, Express, Next.js, Nuxt.js, SvelteKit, Astro, React/Vue Prod, Spring Boot, ASP.NET Core, Go Web, Rust Axum/Actix |
-| `databases` | **14** | AMD64 + ARM64 | MySQL 8.4, MariaDB 11.4, PostgreSQL 17, MongoDB 8.0, Redis 7.4, Valkey 8.1, SQLite Workspace (file/CLI), CouchDB 3.4, ClickHouse 25, InfluxDB 2.7, TimescaleDB, Qdrant, Meilisearch, Typesense |
+| `web-hosting` | **22** | AMD64 + ARM64 | Static Web, Nginx 1.30, Apache 2.4, Caddy 2.11, PHP-FPM, WordPress, Laravel, Django, Flask, FastAPI, Express, Next.js, Nuxt.js, SvelteKit, Astro, React/Vue Prod, Spring Boot, ASP.NET Core, Go Web, Rust Axum/Actix |
+| `databases` | **14** | AMD64 + ARM64 | MySQL 8.4, MariaDB 11.8 LTS, PostgreSQL 18, MongoDB 8.0, Redis 8.6, Valkey 9.2, SQLite Workspace (file/CLI), CouchDB 3.5, ClickHouse 26 LTS, InfluxDB 2.10, TimescaleDB 2.31 (PG18), Qdrant 1.20, Meilisearch 1.59, Typesense 30.2 |
 | `game-servers` | **29** | 14 Multi-arch, 15 AMD64-only | 13 Minecraft (Vanilla, Paper, Purpur, Spigot BuildTools, Fabric, Forge, NeoForge, Velocity, BungeeCord, Waterfall Legacy, Bedrock, PocketMine-MP, Nukkit) + 16 game (Terraria, TShock, Factorio, Valheim, Palworld, Rust, ARK, CS2, Project Zomboid, DST, TF2, FiveM, MTA:SA, Unturned, Mindustry, OpenTTD) |
 | `applications` | **19** | AMD64 + ARM64 | Lavalink, Uptime Kuma, n8n, Gitea, Forgejo, Vaultwarden, File Browser, Syncthing, MinIO, RabbitMQ, Mosquitto, Prometheus, Grafana, ntfy, SearXNG, JupyterLab, Code Server, Open WebUI, Ollama CPU |
 | `utilities` | **5** | AMD64 + ARM64 | SFTP Storage (Wings Native), Backup Worker, Webhook Receiver, API Worker, Queue Worker |
@@ -105,3 +105,4 @@ python3 -m generator package --output dist/vietnam-hosting-universal-eggs.zip
 - [Ma trận Tương thích (AMD64/ARM64, Panel 1.x/2.x, SteamCMD, EULA)](docs/COMPATIBILITY_MATRIX_VI.md)
 - [Chính sách Bảo mật & Chống Lạm dụng Đa Khách hàng](security/policy.md)
 - [Báo cáo Kiểm thử 17 Tiêu chí Bắt buộc](docs/TEST_REPORT.md)
+- [Giấy phép MIT](LICENSE) & [Thông báo Mã nguồn Bên thứ ba & Attribution](THIRD_PARTY_NOTICES.md)

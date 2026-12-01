@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — Node.js 24 LTS
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM node:24-bookworm-slim
+FROM node:24-trixie-slim
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — Node.js 24 LTS" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
@@ -17,7 +19,7 @@ RUN apt-get update \
         ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim g++ make python3 \
     && rm -rf /var/lib/apt/lists/*
 
-RUN corepack enable && corepack prepare pnpm@10 --activate && corepack prepare yarn@4 --activate
+RUN (command -v corepack >/dev/null 2>&1 || npm install -g corepack) && corepack enable && corepack prepare pnpm@10 --activate && corepack prepare yarn@4 --activate
 
 RUN (id -u container >/dev/null 2>&1 || useradd -m -d /home/container -s /bin/bash container) \
     && mkdir -p /opt/vnh /home/container \

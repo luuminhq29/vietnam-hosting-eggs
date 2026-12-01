@@ -1,12 +1,12 @@
 {
   "id": "ollama-cpu",
   "name": "Vietnam Hosting — Ollama CPU Inference Server",
-  "description": "CPU-only Ollama 0.6 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).",
+  "description": "CPU-only Ollama 0.40 local LLM inference server storing models in /home/container/.ollama/models (GPU acceleration is NOT enabled by default).",
   "category": "applications",
   "icon": "ollama",
   "version": "1.0.0",
   "supported_versions": [
-    "0.6.2 (CPU Only)"
+    "0.40.19 (CPU Only)"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 16384,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Ollama CPU 0.6 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.6"
+    "Ollama CPU 0.40 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.40"
   },
   "custom_docker_images": {
-    "Ollama CPU 0.6": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.6"
+    "Ollama CPU 0.40": "ghcr.io/luuminhq29/yolks:ollama_cpu_0.40"
   },
   "dockerfile_path": "docker/services/ollama-cpu/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://ollama.com",
   "eula_required": false,

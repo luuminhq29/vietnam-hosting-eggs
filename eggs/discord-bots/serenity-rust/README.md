@@ -9,10 +9,10 @@
 
 Serenity Rust Discord bot hosting with bounded CARGO_BUILD_JOBS compilation and native release binary execution.
 
-- **Phiên bản hỗ trợ:** Rust Stable 1.86
+- **Phiên bản hỗ trợ:** Rust Stable 1.99
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Không bắt buộc (ứng dụng kết nối outbound)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://github.com/serenity-rs/serenity (Giấy phép: `ISC`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Serenity Rust Discord bot hosting with bounded CARGO_BUILD_JOBS compilation and 
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Rust Stable 1.86 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:rust_stable` |
+| Rust Stable (Official Yolk) | `ghcr.io/pterodactyl/yolks:rust_latest` |
+| Rust Stable 1.99 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:rust_stable` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/rust/stable/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

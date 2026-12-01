@@ -7,6 +7,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — Amazon Linux 2023 (NAT Container)" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 RUN dnf install -y --setopt=install_weak_deps=False --allowerasing \
         bash ca-certificates curl wget git procps-ng iproute bind-utils unzip zip tar nano vim shadow-utils jq openssh-clients openssh-server openssl rsync tmux \
     && dnf clean all

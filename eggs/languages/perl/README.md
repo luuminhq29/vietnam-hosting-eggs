@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Perl 5.40 runtime with cpanm and local::lib user-space module management.
+Perl 5.44 runtime with cpanm and local::lib user-space module management.
 
-- **Phiên bản hỗ trợ:** 5.40
+- **Phiên bản hỗ trợ:** 5.44
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Perl 5.40 runtime with cpanm and local::lib user-space module management.
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Perl 5.40 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:perl_5.40` |
+| Perl 5.44 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:perl_5.44` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/perl/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

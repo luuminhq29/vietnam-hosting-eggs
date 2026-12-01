@@ -4,13 +4,13 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — R Language Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "R 4.4 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.",
+  "description": "R 4.6 statistical computing and Shiny/Plumber API runtime with user-space package library under ~/R/library.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:r_4.4"
+    "ghcr.io/luuminhq29/yolks:r_4.6"
   ],
   "startup": "mkdir -p /home/container/R/library; exec Rscript \"${MAIN_FILE}\"",
   "config": {

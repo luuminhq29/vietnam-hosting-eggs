@@ -1,12 +1,12 @@
 {
   "id": "influxdb",
-  "name": "Vietnam Hosting — InfluxDB 2.7",
-  "description": "InfluxDB 2.7 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
+  "name": "Vietnam Hosting — InfluxDB 2.10",
+  "description": "InfluxDB 2.10 time-series database running unprivileged with BoltDB/TSM storage under /home/container/data.",
   "category": "databases",
   "icon": "influxdb",
   "version": "1.0.0",
   "supported_versions": [
-    "2.7"
+    "2.10"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "InfluxDB 2.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:influxdb_2.7"
+    "InfluxDB 2.10 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:influxdb_2.10"
   },
   "custom_docker_images": {
-    "InfluxDB 2.7": "ghcr.io/luuminhq29/yolks:influxdb_2.7"
+    "InfluxDB 2.10": "ghcr.io/luuminhq29/yolks:influxdb_2.10"
   },
   "dockerfile_path": "docker/services/influxdb/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "MIT",
   "upstream_url": "https://www.influxdata.com",
   "eula_required": false,

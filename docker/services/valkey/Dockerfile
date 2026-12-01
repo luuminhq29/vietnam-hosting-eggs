@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Valkey 8.1
+# Vietnam Hosting Universal Docker Image — Valkey 9.2
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM valkey/valkey:8.1-bookworm
+FROM valkey/valkey:9.2-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Valkey 8.1" \
+      org.opencontainers.image.title="Vietnam Hosting — Valkey 9.2" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

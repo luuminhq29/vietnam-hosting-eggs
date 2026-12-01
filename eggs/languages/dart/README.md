@@ -7,12 +7,12 @@
 
 ## 1. Tổng quan
 
-Dart 3.7 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.
+Dart 3.14 SDK hosting with pubspec.yaml dependency resolution and optional native AOT compilation.
 
-- **Phiên bản hỗ trợ:** 3.7
+- **Phiên bản hỗ trợ:** 3.14
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://dart.dev (Giấy phép: `BSD-3-Clause`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,7 +29,8 @@ Dart 3.7 SDK hosting with pubspec.yaml dependency resolution and optional native
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Dart 3.7 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dart_3.7` |
+| Dart Stable (Official Yolk) | `ghcr.io/pterodactyl/yolks:dart_stable` |
+| Dart 3.14 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dart_3.14` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/dart/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

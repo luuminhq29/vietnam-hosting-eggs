@@ -1,12 +1,12 @@
 {
   "id": "searxng",
   "name": "Vietnam Hosting — SearXNG Privacy Metasearch",
-  "description": "Privacy-respecting SearXNG metasearch engine with auto-generated secret key and persistent settings.yml.",
+  "description": "Privacy-respecting SearXNG (2026.11.30) metasearch engine with auto-generated secret key and persistent settings.yml.",
   "category": "applications",
   "icon": "searxng",
   "version": "1.0.0",
   "supported_versions": [
-    "2025/2026 Pinned"
+    "2026.11.30"
   ],
   "supported_architectures": [
     "amd64",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "AGPL-3.0",
   "upstream_url": "https://docs.searxng.org",
   "eula_required": false,

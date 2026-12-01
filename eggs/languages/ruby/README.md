@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Ruby 3.4 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.
+Ruby 4.0 runtime with Bundler and automatic Gemfile installation for Rails, Sinatra, and bots.
 
-- **Phiên bản hỗ trợ:** 3.4
+- **Phiên bản hỗ trợ:** 4.0
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Ruby 3.4 runtime with Bundler and automatic Gemfile installation for Rails, Sina
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Ruby 3.4 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:ruby_3.4` |
+| Ruby 4.0 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:ruby_4.0` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/ruby/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

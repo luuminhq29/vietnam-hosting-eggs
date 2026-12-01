@@ -1,12 +1,12 @@
 {
   "id": "timescaledb",
-  "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 17)",
-  "description": "PostgreSQL 17 with TimescaleDB hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
+  "name": "Vietnam Hosting — TimescaleDB (PostgreSQL 18)",
+  "description": "PostgreSQL 18 with TimescaleDB 2.31 hypertable extension preloaded, SCRAM-SHA-256 auth, and PG_VERSION safety check.",
   "category": "databases",
   "icon": "timescaledb",
   "version": "1.0.0",
   "supported_versions": [
-    "2.18 (PostgreSQL 17)"
+    "2.31 (PostgreSQL 18)"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 2048,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "TimescaleDB PG17 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+    "TimescaleDB PG18 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
   },
   "custom_docker_images": {
-    "TimescaleDB PG17": "ghcr.io/luuminhq29/yolks:timescaledb_pg17"
+    "TimescaleDB PG18": "ghcr.io/luuminhq29/yolks:timescaledb_pg18"
   },
   "dockerfile_path": "docker/services/timescaledb/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "Apache-2.0 / Timescale License",
   "upstream_url": "https://www.timescale.com",
   "eula_required": false,

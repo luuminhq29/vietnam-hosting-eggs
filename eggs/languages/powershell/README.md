@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Cross-platform PowerShell 7.5 runtime for automation scripts, API integrations, and scheduled DevOps jobs.
+Cross-platform PowerShell 7.7 runtime (multi-arch AMD64 & ARM64) for automation scripts, API integrations, and scheduled DevOps jobs.
 
-- **Phiên bản hỗ trợ:** 7.5
+- **Phiên bản hỗ trợ:** 7.7
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Không bắt buộc (ứng dụng kết nối outbound)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Cross-platform PowerShell 7.5 runtime for automation scripts, API integrations, 
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| PowerShell 7.5 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:powershell_7.5` |
+| PowerShell 7.7 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:powershell_7.7` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/powershell/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

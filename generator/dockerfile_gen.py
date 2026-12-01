@@ -29,6 +29,8 @@ def _render_debian_dockerfile(
         f'      org.opencontainers.image.title="Vietnam Hosting — {title}" \\',
         '      org.opencontainers.image.licenses="MIT"',
         "",
+        "USER root",
+        "",
         "ENV DEBIAN_FRONTEND=noninteractive \\",
         "    LANG=C.UTF-8 \\",
         "    LC_ALL=C.UTF-8",
@@ -89,6 +91,8 @@ def _render_alpine_dockerfile(
         f'      org.opencontainers.image.title="Vietnam Hosting — {title}" \\',
         '      org.opencontainers.image.licenses="MIT"',
         "",
+        "USER root",
+        "",
         "RUN apk add --no-cache \\",
         f"        bash ca-certificates curl wget git tini procps iproute2 bind-tools unzip zip tar nano vim tzdata {apk_pkgs}",
     ]
@@ -145,6 +149,12 @@ def _render_rpm_dockerfile(
             f"    && pacman -S --noconfirm --needed bash ca-certificates curl wget git procps-ng iproute2 bind unzip zip tar nano vim shadow {pkgs} \\\n"
             "    && pacman -Scc --noconfirm"
         )
+    elif pkg_mgr == "microdnf":
+        install_block = (
+            "RUN microdnf install -y --setopt=install_weak_deps=0 \\\n"
+            f"        bash ca-certificates git procps-ng iproute unzip zip tar shadow-utils {pkgs} \\\n"
+            "    && microdnf clean all"
+        )
     else:
         install_block = (
             f"RUN {pkg_mgr} install -y --setopt=install_weak_deps=False --allowerasing \\\n"
@@ -160,6 +170,8 @@ def _render_rpm_dockerfile(
         '      org.opencontainers.image.url="https://vietnam-hosting.net" \\',
         f'      org.opencontainers.image.title="Vietnam Hosting — {title}" \\',
         '      org.opencontainers.image.licenses="MIT"',
+        "",
+        "USER root",
         "",
         install_block,
     ]
@@ -246,7 +258,7 @@ def generate_all_dockerfiles(dry_run: bool = False) -> list[dict[str, Any]]:
                 img.get("extra_run", []),
                 img.get("env", {}),
             )
-        elif family in ("dnf", "zypper", "pacman"):
+        elif family in ("dnf", "microdnf", "zypper", "pacman"):
             content = _render_rpm_dockerfile(
                 img["base_image"],
                 img["title"],

@@ -4,7 +4,7 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — n8n Workflow Automation",
   "author": "eggs@vietnam-hosting.net",
   "description": "Fair-code n8n workflow automation platform bound to 0.0.0.0:{{SERVER_PORT}} (Docker Socket execution disabled in shared Wings).",

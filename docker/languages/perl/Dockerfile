@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Perl 5.40 + cpanm
+# Vietnam Hosting Universal Docker Image — Perl 5.44 + cpanm
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM perl:5.40-slim-bookworm
+FROM perl:5.44-slim-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Perl 5.40 + cpanm" \
+      org.opencontainers.image.title="Vietnam Hosting — Perl 5.44 + cpanm" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

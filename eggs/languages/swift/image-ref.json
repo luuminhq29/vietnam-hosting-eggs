@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/languages/swift/Dockerfile",
   "docker_images": {
-    "Swift 6.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.1"
+    "Swift 6.4 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:swift_6.4"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:swift_6.1"
+    "ghcr.io/luuminhq29/yolks:swift_6.4"
   ],
   "custom_ghcr_targets": {
-    "Swift 6.1": "ghcr.io/luuminhq29/yolks:swift_6.1"
+    "Swift 6.4": "ghcr.io/luuminhq29/yolks:swift_6.4"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — PHP 8.4 + Nginx + PHP-FPM + Composer
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM php:8.4-fpm-bookworm
+FROM php:8.4-fpm-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — PHP 8.4 + Nginx + PHP-FPM + Composer" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

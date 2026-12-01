@@ -4,13 +4,13 @@
     "version": "PTDL_v1",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Kotlin Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Kotlin 2.1 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
+  "description": "Kotlin 2.4 JVM runtime with kotlinc, Gradle, and automatic JVM heap calculation.",
   "features": null,
   "images": [
-    "ghcr.io/luuminhq29/yolks:kotlin_2.1"
+    "ghcr.io/luuminhq29/yolks:kotlin_2.4"
   ],
   "startup": "MEM={{SERVER_MEMORY}}; HEAP=$(( MEM * 75 / 100 )); (( HEAP < 128 )) && HEAP=128; if [[ -f build.gradle.kts ]] && [[ -x ./gradlew ]]; then ./gradlew shadowJar --no-daemon || ./gradlew build -x test --no-daemon; elif [[ -f \"${SOURCE_FILE}\" ]] && [[ ! -f \"${APP_JAR}\" ]]; then kotlinc \"${SOURCE_FILE}\" -include-runtime -d \"${APP_JAR}\"; fi; exec java -Xms128M -Xmx\"${HEAP}M\" -jar \"${APP_JAR}\"",
   "config": {

@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — PocketMine-MP PHP 8.3
+# Vietnam Hosting Universal Docker Image — PocketMine-MP PHP 8.4
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM php:8.3-cli-bookworm
+FROM php:8.4-cli-trixie
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — PocketMine-MP PHP 8.3" \
+      org.opencontainers.image.title="Vietnam Hosting — PocketMine-MP PHP 8.4" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

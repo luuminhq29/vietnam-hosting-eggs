@@ -1,12 +1,14 @@
-# Vietnam Hosting Universal Docker Image — Typesense 28.0
+# Vietnam Hosting Universal Docker Image — Typesense 30.2
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM typesense/typesense:28.0
+FROM typesense/typesense:30.2
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
-      org.opencontainers.image.title="Vietnam Hosting — Typesense 28.0" \
+      org.opencontainers.image.title="Vietnam Hosting — Typesense 30.2" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \

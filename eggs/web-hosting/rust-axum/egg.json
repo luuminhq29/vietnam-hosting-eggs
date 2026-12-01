@@ -4,13 +4,14 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Rust Axum Web Hosting",
   "author": "eggs@vietnam-hosting.net",
   "description": "Rust Axum async web server hosting with bounded CARGO_BUILD_JOBS release build and 0.0.0.0:{{SERVER_PORT}} binding.",
   "features": null,
   "docker_images": {
-    "Rust Stable 1.86 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
+    "Rust Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:rust_latest",
+    "Rust Stable 1.99 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:rust_stable"
   },
   "file_denylist": [],
   "startup": "export PORT={{SERVER_PORT}} HOST=0.0.0.0 CARGO_BUILD_JOBS=\"${BUILD_JOBS}\"; if [[ -f Cargo.toml ]] && [[ \"${AUTO_BUILD}\" == \"1\" ]]; then cargo build --release --jobs \"${BUILD_JOBS}\"; fi; exec \"./target/release/${BIN_NAME}\"",

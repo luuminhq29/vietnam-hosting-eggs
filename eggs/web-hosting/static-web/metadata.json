@@ -1,12 +1,12 @@
 {
   "id": "static-web",
   "name": "Vietnam Hosting — Static HTML/CSS/JS Hosting",
-  "description": "High-speed rootless Nginx static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.",
+  "description": "High-speed rootless Nginx 1.30 static website hosting with SPA fallback option, gzip, /healthz endpoint, and Git deploy.",
   "category": "web-hosting",
   "icon": "html5",
   "version": "1.0.0",
   "supported_versions": [
-    "Nginx 1.28"
+    "Nginx 1.30"
   ],
   "supported_architectures": [
     "amd64",
@@ -17,10 +17,10 @@
   "minimum_disk_mb": 512,
   "resource_basis": "recommended_estimate",
   "docker_images": {
-    "Nginx 1.28 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "Nginx 1.30 Rootless (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:nginx_1.30"
   },
   "custom_docker_images": {
-    "Nginx 1.28": "ghcr.io/luuminhq29/yolks:nginx_1.28"
+    "Nginx 1.30": "ghcr.io/luuminhq29/yolks:nginx_1.30"
   },
   "dockerfile_path": "docker/services/nginx/Dockerfile",
   "image_source": "requires_ghcr_build",
@@ -46,7 +46,7 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "upstream_license": "BSD-2-Clause",
   "upstream_url": "https://nginx.org",
   "eula_required": false,

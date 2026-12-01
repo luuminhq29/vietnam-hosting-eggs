@@ -4,18 +4,23 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/languages/dotnet/10/Dockerfile",
   "docker_images": {
+    ".NET 10.0 LTS (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_10",
     ".NET 10.0 LTS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_10",
-    ".NET 8.0 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_8"
+    ".NET 11.0 STS (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dotnet_11",
+    ".NET 8.0 (Official Yolk)": "ghcr.io/pterodactyl/yolks:dotnet_8"
   },
   "ptdl_v1_images": [
+    "ghcr.io/pterodactyl/yolks:dotnet_10",
     "ghcr.io/luuminhq29/yolks:dotnet_10",
-    "ghcr.io/luuminhq29/yolks:dotnet_8"
+    "ghcr.io/luuminhq29/yolks:dotnet_11",
+    "ghcr.io/pterodactyl/yolks:dotnet_8"
   ],
   "custom_ghcr_targets": {
-    ".NET 10.0 LTS": "ghcr.io/luuminhq29/yolks:dotnet_10"
+    ".NET 10.0 LTS": "ghcr.io/luuminhq29/yolks:dotnet_10",
+    ".NET 11.0 STS": "ghcr.io/luuminhq29/yolks:dotnet_11"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Privacy-respecting SearXNG metasearch engine with auto-generated secret key and persistent settings.yml.
+Privacy-respecting SearXNG (2026.11.30) metasearch engine with auto-generated secret key and persistent settings.yml.
 
-- **Phiên bản hỗ trợ:** 2025/2026 Pinned
+- **Phiên bản hỗ trợ:** 2026.11.30
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)

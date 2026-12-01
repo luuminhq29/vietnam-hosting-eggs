@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/languages/perl/Dockerfile",
   "docker_images": {
-    "Perl 5.40 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.40"
+    "Perl 5.44 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.44"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:perl_5.40"
+    "ghcr.io/luuminhq29/yolks:perl_5.44"
   ],
   "custom_ghcr_targets": {
-    "Perl 5.40": "ghcr.io/luuminhq29/yolks:perl_5.40"
+    "Perl 5.44": "ghcr.io/luuminhq29/yolks:perl_5.44"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

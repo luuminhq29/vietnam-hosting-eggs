@@ -1,12 +1,14 @@
 # Vietnam Hosting Universal Docker Image — .NET 11.0 STS SDK
 # Target Registry (publish required): ghcr.io/luuminhq29/yolks
 # Unprivileged runtime compatible with Pterodactyl Wings (/home/container)
-FROM mcr.microsoft.com/dotnet/sdk:11.0-noble
+FROM mcr.microsoft.com/dotnet/sdk:11.0-resolute
 
 LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.url="https://vietnam-hosting.net" \
       org.opencontainers.image.title="Vietnam Hosting — .NET 11.0 STS SDK" \
       org.opencontainers.image.licenses="MIT"
+
+USER root
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
@@ -14,7 +16,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim libicu74 \
+        ca-certificates curl wget git tini procps iproute2 dnsutils unzip zip tar nano vim  \
     && rm -rf /var/lib/apt/lists/*
 
 RUN (id -u container >/dev/null 2>&1 || useradd -m -d /home/container -s /bin/bash container) \

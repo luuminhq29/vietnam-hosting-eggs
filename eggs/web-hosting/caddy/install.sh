@@ -81,7 +81,7 @@ cat > /mnt/server/Caddyfile <<'EOF'
 EOF
 fi
 if [[ ! -f /mnt/server/public/index.html ]]; then
-    printf '<h1>Vietnam Hosting Caddy 2.9 Ready</h1>\n' > /mnt/server/public/index.html
+    printf '<h1>Vietnam Hosting Caddy 2.11 Ready</h1>\n' > /mnt/server/public/index.html
 fi
 
 {

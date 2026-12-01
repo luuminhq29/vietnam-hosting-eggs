@@ -3,7 +3,7 @@
 > **Project:** Vietnam Hosting Universal Pterodactyl Egg System  
 > **Website:** https://vietnam-hosting.net  
 > **Target Panel Schema:** `PTDL_v1` & `PTDL_v2` (Pterodactyl Panel 1.0–1.12+ & Wings)  
-> **Last Updated:** 2026-11-24
+> **Last Updated:** 2026-12-01
 
 ## Phase Progress
 

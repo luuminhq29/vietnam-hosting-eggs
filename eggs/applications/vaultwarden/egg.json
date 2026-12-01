@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Vaultwarden Password Manager",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Lightweight Rust Bitwarden-compatible Vaultwarden server (must be fronted by HTTPS reverse proxy for WebCrypto).",
+  "description": "Lightweight Rust Bitwarden-compatible Vaultwarden 1.37 server (must be fronted by HTTPS reverse proxy for WebCrypto).",
   "features": null,
   "docker_images": {
-    "Vaultwarden 1.33 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:vaultwarden_1.33"
+    "Vaultwarden 1.37 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:vaultwarden_1.37"
   },
   "file_denylist": [],
   "startup": "export ROCKET_ADDRESS=0.0.0.0 ROCKET_PORT={{SERVER_PORT}} DATA_FOLDER=/home/container/data SIGNUPS_ALLOWED=\"${SIGNUPS_ALLOWED}\"; exec /vaultwarden",

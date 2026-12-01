@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Haskell GHC 9.10 + Cabal runtime with bounded compile parallelism for compiled executables and services.
+Haskell GHC 9.14 + Cabal runtime with bounded compile parallelism for compiled executables and services.
 
-- **Phiên bản hỗ trợ:** GHC 9.10
+- **Phiên bản hỗ trợ:** GHC 9.14
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Haskell GHC 9.10 + Cabal runtime with bounded compile parallelism for compiled e
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Haskell GHC 9.10 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:haskell_9.10` |
+| Haskell GHC 9.14 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:haskell_9.14` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/haskell/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

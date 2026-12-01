@@ -4,16 +4,18 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/languages/elixir/Dockerfile",
   "docker_images": {
-    "Elixir 1.18 OTP 27 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:elixir_1.18"
+    "Elixir Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:elixir_latest",
+    "Elixir 1.19 OTP 28 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:elixir_1.19"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:elixir_1.18"
+    "ghcr.io/pterodactyl/yolks:elixir_latest",
+    "ghcr.io/luuminhq29/yolks:elixir_1.19"
   ],
   "custom_ghcr_targets": {
-    "Elixir 1.18 OTP 27": "ghcr.io/luuminhq29/yolks:elixir_1.18"
+    "Elixir 1.19 OTP 28": "ghcr.io/luuminhq29/yolks:elixir_1.19"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

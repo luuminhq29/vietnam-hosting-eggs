@@ -4,13 +4,13 @@
     "version": "PTDL_v2",
     "update_url": null
   },
-  "exported_at": "2026-11-24T00:00:00+00:00",
+  "exported_at": "2026-12-01T00:00:00+00:00",
   "name": "Vietnam Hosting — Perl Hosting",
   "author": "eggs@vietnam-hosting.net",
-  "description": "Perl 5.40 runtime with cpanm and local::lib user-space module management.",
+  "description": "Perl 5.44 runtime with cpanm and local::lib user-space module management.",
   "features": null,
   "docker_images": {
-    "Perl 5.40 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.40"
+    "Perl 5.44 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:perl_5.44"
   },
   "file_denylist": [],
   "startup": "if [[ -f cpanfile ]] && [[ \"${INSTALL_DEPS}\" == \"1\" ]]; then cpanm --notest --local-lib=/home/container/local --installdeps .; fi; exec perl \"${MAIN_FILE}\"",

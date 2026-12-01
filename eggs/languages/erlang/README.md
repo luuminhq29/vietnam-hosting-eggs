@@ -7,9 +7,9 @@
 
 ## 1. Tổng quan
 
-Erlang/OTP 27 runtime with rebar3 for concurrent distributed services and messaging backends.
+Erlang/OTP 28 runtime with rebar3 for concurrent distributed services and messaging backends.
 
-- **Phiên bản hỗ trợ:** OTP 27
+- **Phiên bản hỗ trợ:** OTP 28
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Có (bind `0.0.0.0:{{SERVER_PORT}}` theo allocation)
 - **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
@@ -29,7 +29,7 @@ Erlang/OTP 27 runtime with rebar3 for concurrent distributed services and messag
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
-| Erlang/OTP 27 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:erlang_27` |
+| Erlang/OTP 28 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:erlang_28` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/erlang/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

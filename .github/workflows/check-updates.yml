@@ -19,8 +19,39 @@ jobs:
         with:
           python-version: "3.13"
       - name: Run lifecycle audit (dry-run)
-        run: python3 -m generator update --dry-run > docs/lifecycle-report.json
+        run: |
+          python3 -m generator update --dry-run > docs/lifecycle-report.json
+          python3 - <<'PY'
+          import json, os
+          rep = json.load(open("docs/lifecycle-report.json", encoding="utf-8"))
+          lines = [
+              "## Runtime Lifecycle & EOL Audit",
+              f"- **Checked On:** `{rep['checked_on']}`",
+              f"- **Tracked Runtimes:** `{rep['tracked_runtimes']}`",
+              f"- **Tracked Docker Images:** `{rep['tracked_docker_images']}`",
+              "",
+          ]
+          alerts = rep.get("lifecycle_alerts", [])
+          if alerts:
+              lines.append("| Runtime | Version | EOL Date | Status | Recommendation |")
+              lines.append("| :--- | :--- | :--- | :--- | :--- |")
+              for a in alerts:
+                  lines.append(f"| {a['runtime']} | `{a['version']}` | `{a['eol_date']}` | `{a['status']}` | {a['recommendation']} |")
+          else:
+              lines.append("All tracked runtimes are within active support windows.")
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as fh:
+                  fh.write("\n".join(lines) + "\n")
+          PY
+      - name: Upload lifecycle report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: runtime-lifecycle-report
+          path: docs/lifecycle-report.json
       - name: Create Draft PR if lifecycle report changed (never auto-merges to production)
+        id: create-pr
+        continue-on-error: true
         uses: peter-evans/create-pull-request@v7
         with:
           branch: chore/runtime-lifecycle-check
@@ -30,3 +61,7 @@ jobs:
             **Production Gate:** This PR is opened as a **Draft** and must pass `validate.yml`, `security-scan.yml`, and human review before merging.
           draft: true
           commit-message: "chore(versions): update runtime lifecycle report"
+      - name: Note if repository PR creation is disabled
+        if: steps.create-pr.outcome == 'failure'
+        run: |
+          echo "::notice::Draft PR creation skipped (enable 'Allow GitHub Actions to create and approve pull requests' in Settings -> Actions -> General to auto-open Draft PRs). Lifecycle report is attached as a workflow artifact and job summary."

@@ -12,7 +12,7 @@ Discord.NET C# bot hosting on .NET LTS/STS with Release publish and secure token
 - **Phiên bản hỗ trợ:** .NET 8.0, .NET 10.0 LTS, .NET 11.0 STS
 - **Kiến trúc CPU:** AMD64, ARM64
 - **Cổng mạng inbound:** Không bắt buộc (ứng dụng kết nối outbound)
-- **Nguồn Docker Image:** Custom Vietnam Hosting Dockerfile (cần build & publish lên GHCR trước khi triển khai)
+- **Nguồn Docker Image:** Official Yolks mặc định + Dockerfile GHCR Vietnam Hosting tùy chọn build
 - **Dự án upstream:** https://github.com/discord-net/Discord.Net (Giấy phép: `MIT`)
 
 ## 2. Yêu cầu tài nguyên (Khuyến nghị)
@@ -29,8 +29,10 @@ Discord.NET C# bot hosting on .NET LTS/STS with Release publish and secure token
 
 | Nhãn hiển thị | Docker Image |
 | :--- | :--- |
+| .NET 10.0 LTS (Official Yolk) | `ghcr.io/pterodactyl/yolks:dotnet_10` |
 | .NET 10.0 LTS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dotnet_10` |
-| .NET 8.0 (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dotnet_8` |
+| .NET 11.0 STS (Vietnam Hosting GHCR) | `ghcr.io/luuminhq29/yolks:dotnet_11` |
+| .NET 8.0 (Official Yolk) | `ghcr.io/pterodactyl/yolks:dotnet_8` |
 
 > [!IMPORTANT]
 > Dockerfile nguồn được cung cấp tại `docker/languages/dotnet/10/Dockerfile`. Image đích trên GHCR: `ghcr.io/luuminhq29/yolks:*` (build & publish qua `.github/workflows/build-images.yml` hoặc `vnh-egg build`).

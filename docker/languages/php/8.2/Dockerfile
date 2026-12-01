@@ -8,6 +8,8 @@ LABEL org.opencontainers.image.vendor="Vietnam Hosting" \
       org.opencontainers.image.title="Vietnam Hosting — PHP 8.2 + Nginx + PHP-FPM + Composer" \
       org.opencontainers.image.licenses="MIT"
 
+USER root
+
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
     LC_ALL=C.UTF-8

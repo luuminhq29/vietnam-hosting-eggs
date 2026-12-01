@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/linux/opensuse/Dockerfile",
   "docker_images": {
-    "openSUSE Leap (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:opensuse_15.6"
+    "openSUSE Leap (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:opensuse_16.1"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:opensuse_15.6"
+    "ghcr.io/luuminhq29/yolks:opensuse_16.1"
   ],
   "custom_ghcr_targets": {
-    "openSUSE Leap": "ghcr.io/luuminhq29/yolks:opensuse_15.6"
+    "openSUSE Leap": "ghcr.io/luuminhq29/yolks:opensuse_16.1"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

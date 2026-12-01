@@ -4,16 +4,18 @@
     "PTDL_v1",
     "PTDL_v2"
   ],
-  "image_source": "requires_ghcr_build",
+  "image_source": "hybrid_official_and_ghcr",
   "dockerfile_path": "docker/languages/dart/Dockerfile",
   "docker_images": {
-    "Dart 3.7 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.7"
+    "Dart Stable (Official Yolk)": "ghcr.io/pterodactyl/yolks:dart_stable",
+    "Dart 3.14 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:dart_3.14"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:dart_3.7"
+    "ghcr.io/pterodactyl/yolks:dart_stable",
+    "ghcr.io/luuminhq29/yolks:dart_3.14"
   ],
   "custom_ghcr_targets": {
-    "Dart 3.7": "ghcr.io/luuminhq29/yolks:dart_3.7"
+    "Dart 3.14": "ghcr.io/luuminhq29/yolks:dart_3.14"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."

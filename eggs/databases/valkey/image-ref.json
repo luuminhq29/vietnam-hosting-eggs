@@ -7,13 +7,13 @@
   "image_source": "requires_ghcr_build",
   "dockerfile_path": "docker/services/valkey/Dockerfile",
   "docker_images": {
-    "Valkey 8.1 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_8.1"
+    "Valkey 9.2 (Vietnam Hosting GHCR)": "ghcr.io/luuminhq29/yolks:valkey_9.2"
   },
   "ptdl_v1_images": [
-    "ghcr.io/luuminhq29/yolks:valkey_8.1"
+    "ghcr.io/luuminhq29/yolks:valkey_9.2"
   ],
   "custom_ghcr_targets": {
-    "Valkey 8.1": "ghcr.io/luuminhq29/yolks:valkey_8.1"
+    "Valkey 9.2": "ghcr.io/luuminhq29/yolks:valkey_9.2"
   },
   "ghcr_published": false,
   "note": "Custom ghcr.io/luuminhq29/yolks:* images are built and published via .github/workflows/build-images.yml."
